@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T19:12:48.509188+00:00",
+  "generated_at": "2026-11-28T17:50:41.763116+00:00",
   "items": [
     {
       "competitor_group": "XP/Clear/Rico",
@@ -4869,6 +4869,84 @@
       "why_it_matters": "Ferramenta de IA do BTG chegando a escritórios parceiros é sinal de diferenciação tecnológica no atendimento ao investidor, mas via canal de assessoria.",
       "relevance": "média",
       "also_reported_by": []
+    },
+    {
+      "competitor_group": "BTG Pactual",
+      "matched_alias": "BTG Pactual",
+      "title": "BTG cria fundo de investimentos para comprar até R$ 1,5 bilhão em créditos consignados do BRB - G1",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVURnaFJhLWlYbFl6Ykc2a2tCbTJ3OVBTalNncnhoZDhfRFZINml2ajBaV2FMa20xOUhlR0o0ZmVJRHhxaHdnRk5uOUZnMTlnakVrOXNmOTJQT1BHQ1pZMFFHcEFhcHFSWjRzUHd3a09zTWRwMGdRcGJnNVRvaWhaeTJNWGNhZ2FlbDY0cEF4S3B6b3RqUXBJZzI4UW54bmMxNGF4elpUdzN3Z25HYUtSd08zc3Nabmxibi16dExpOHdWRTZDR3lrbGZjbXg5YlkweTZCUUdqZEhkNzhPeWp5RXNKaldtcE5QUThIadIB-wFBVV95cUxNMWpXVE1wN25aYmNTVGJ4T29ucF96dl9FaThobUhoWWZ0bFlwMnd6c1NWTjRUMDM3ZHVQRkE4N0l2cUlUZ3NkUnBwZk9mLWJ0NzA3SVBPNTBwdmNPVVJRN3ppRXFYcVhRaWwtVnU4MEROMUY3OVZkZHVhd1dRckdVWEhYdFpfeUZJSk9HVU8tNXNHVmZhc3l2Q3VpT2NfQWpLNFl6Mk5ZV2Q2MjNYYjJHNDU4TVlwVlBPdmZHZXZUVG13T25YaXdvRmw3cV9YamdhUFl1SmRUTjJYZ0hvdl9DSm1aVWhlZkJHUjJrRWc4SURFQWVtdGNmT0lHcw?oc=5",
+      "source": "G1",
+      "published_at": "2026-11-27T22:33:08+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVURnaFJhLWlYbFl6Ykc2a2tCbTJ3OVBTalNncnhoZDhfRFZINml2ajBaV2FMa20xOUhlR0o0ZmVJRHhxaHdnRk5uOUZnMTlnakVrOXNmOTJQT1BHQ1pZMFFHcEFhcHFSWjRzUHd3a09zTWRwMGdRcGJnNVRvaWhaeTJNWGNhZ2FlbDY0cEF4S3B6b3RqUXBJZzI4UW54bmMxNGF4elpUdzN3Z25HYUtSd08zc3Nabmxibi16dExpOHdWRTZDR3lrbGZjbXg5YlkweTZCUUdqZEhkNzhPeWp5RXNKaldtcE5QUThIadIB-wFBVV95cUxNMWpXVE1wN25aYmNTVGJ4T29ucF96dl9FaThobUhoWWZ0bFlwMnd6c1NWTjRUMDM3ZHVQRkE4N0l2cUlUZ3NkUnBwZk9mLWJ0NzA3SVBPNTBwdmNPVVJRN3ppRXFYcVhRaWwtVnU4MEROMUY3OVZkZHVhd1dRckdVWEhYdFpfeUZJSk9HVU8tNXNHVmZhc3l2Q3VpT2NfQWpLNFl6Mk5ZV2Q2MjNYYjJHNDU4TVlwVlBPdmZHZXZUVG13T25YaXdvRmw3cV9YamdhUFl1SmRUTjJYZ0hvdl9DSm1aVWhlZkJHUjJrRWc4SURFQWVtdGNmT0lHcw?oc=5\" target=\"_blank\">BTG cria fundo de investimentos para comprar até R$ 1,5 bilhão em créditos consignados do BRB</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">G1</font>",
+      "source_indices": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        39,
+        40,
+        43,
+        44,
+        45,
+        48,
+        57
+      ],
+      "primary_index": 33,
+      "axes": [
+        "Produtos Novos"
+      ],
+      "confirmation": "confirmado",
+      "daily_trigger": false,
+      "trigger_reason": null,
+      "why_it_matters": "Fundo de crédito consignado do BRB é operação de atacado/crédito, sem impacto no cliente investidor de varejo do BTG.",
+      "relevance": "média",
+      "also_reported_by": [
+        {
+          "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZWFPTndycXB3cXZwRV9sWDhieVpmVVdkb2tZOEttQVg0LWRVN1VrR00zMl80Z1dTb0ZJTmpFdk1MZTVXcmhnNzBUTk1rWWltV2prcGRuc201ZnhDTkNFc3V0WUJkTmNhdmx1NE5tQTVDMTFpR0ZGcVB3ZWhzaUd3WTRaTVRwR3U3Y3dPc2twOUx6eXdXeEg3VFZBV2FPN1hoRHM3Yl96aXRBYXg5dnBvd3M0MzhIQUhjZXdHekVJQVc?oc=5"
+        },
+        {
+          "source": "UOL Economia",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX2hHbWVjQXkyRlpvTzd4ZWR5OW5oVDUtd3lEQ1ZWTDRpR1l4VU04N1lTVmFKRXVLNklnaHIzM1ZZVHNhV0lfVmVDQ1NvNWZqTmdoWjk3TTZ3TzNjaXZ5bnRrLTV0Wjd2dldrMXVNZURCaGo0dHpSc05jY3UtQ0FTZWpfdVEtSGhQM0FjVmd3TUN0ZV9OZ292ck1oQk91SGJSeHc3MFZUV0tJdXlFR1hST3Y2ZnlxclF6V0dCU3ZoSUFDYldKdUE?oc=5"
+        },
+        {
+          "source": "CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZXZwU0FVR1FMTVpZYlRYNXo0NXJqZnlHZEVXVlgtdWZkdWFYU0hmbWZfUDVKakxWWGVRQWh5V1JMSkNYN1dWSFdDMFpXTGhxRlhPcWx3dUFsbkV3WktTTGFxcTBMQU1PYTU5SVRFLWplUGV1OFFDUmxGaklEalYyQW8xUjRzakROQ2ZqRWdlbVhrb3ZuejVsS1lJU2pkN25kLWlvV3B4TXpWbnBSTXJDdUphZWdSRk03cS0xT0pKZw?oc=5"
+        },
+        {
+          "source": "VEJA",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPejdwb0hXdlJBVjRJZEVtdjcxaXZQWkJPVnZlQ0FnS0tGM2FRb2c3TUh0bUZKOGZHd3ZqVGJXWkpuM3ZWY0Rwb3ZJYVpQZVVibEd1OTVTeVlWTVZ4RlpNUFM1N1BmeFN4dlN0WEQ4cndIVV9tZ2pib1d1OTZMV1p5RGFRQTBMc0lXa3ZBNGVxbEVSV0lUeGdBRTJqZw?oc=5"
+        },
+        {
+          "source": "BPMoney",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ocTVsdEpYR2QydGtsa0NQdUNkQXFBLTRzUW53Y1FIWDNoZ3pVb0EzV3BsazNncHNsWVBXWXFLWURZOU9Wb3FpdVl3SVFuTmhwczlQUVdObnVEWnRLZkJPRFQtdHBfRUItbkFqYVFiaEYwT0tqQXVzZ0JmZzFvdw?oc=5"
+        },
+        {
+          "source": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNczAyUG9oRl9HVTFNWjhKZWRrUGlCUFNXTHZHN1dhT0Z4dW55c0ZaOVBZLUZMQ1Q1WXBaUjNCQlRFTFNDY3hVbXNHcnFMV2wzdkhSM3JXN2tBcW80cnZIcVFDVkRGQnY3RWVLVDI0UHBiY21RaGI4dnRTMlJWNVRkck4tMFFBSk9OZThWWWdhc1Y0M0RxYVU3cDNKLVB4ZUs0QXRoOXU4cUdDYWhBNHZxR295OF8zWkJ1VFFiUXZSUDJWa05yLXA1RjZjdVTSAdIBQVVfeXFMTzlYZUNvV1pFdEJxdlo2VzFFVlA2SmdWTzZrNFNLeE1tZmZwUW5vTDItR1VVMklVUkRiVk5JNFF1LUsycndqb1VuQm04MHZUbUdyVHpCUmN1WlhGS3VoNktmT25kWjVhLXFaYURiTXUxMGFybEdSYW5Weml0bzRjdVhxVFFPR3l0cXpXOUtzY1N6NnpkWmdnX0lNa09OenBpREtYUDgyQlR1RXZ6R1ZULVNJVEFMdkpIT1lzeXNRMklOTU9KMmFGODd3UDQxYWNUSUVB?oc=5"
+        },
+        {
+          "source": "Visno Invest",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNjd1QmlEaVpYZFZqT0g5Qmtaa2tVbEY2Vzg1S3FNUGtXSUhGdVZIWXdFUWZMZUVxUDA4Z0trVGt4MU9yZFpXbkEyWTZ1NkdwUk1Ib0xpVEppOUVQVWt0SUg0dlVVclhvc2pkbWNDd1FwNUlZZWdIR1pKY2prZzFGbzV4T1NhLXZfNXR5WGxncTkxZG9oTGI3dWR2Q0lhRENBMDdQaldYNFMxVDJOVTZB?oc=5"
+        },
+        {
+          "source": "R7",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQejZ2eDdmalpFc01QajEtVEp6QjhYUEozQmEwLUZ0dUtOTkJiUmw1c21wSW1URWc5dldKVHpORjF2Mzk0RG5KU2NWb1J2ZzREQUZwRHo3U3NZbmpnQlZrdUwwLWZWUF9UbzlacUd3dVBNemt5c0tFM0QxWm5icm5GWTlJSHR6YVpwT3g0aV9IZUVoZTFpU0JSRS1GbW9vbmlubFFweUJKSk5MdVFTTnpB?oc=5"
+        },
+        {
+          "source": "Times Brasil | CNBC",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWi16cEFvVmlfQWREdUs1LXZHRU9XUnIzT1htTWt6UHNaM0tEX2N3R3hZZ3ljVnVxQnl0Tm0ybDNjT1JZaTBISUpJeHpPNnRkeTZ6eVBuNmNKajZ6OWJwVGRhNF90aS1hZDNtYXRxYUdQdVN1bmgzUjdDbDhCRktxZmNxOE9TUE9NT0pmNEhoUHBsTXVoNVloVWZrdjUzVGc?oc=5"
+        },
+        {
+          "source": "boca.com.br",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YM0ozbFA0N3ROQWtlWEFkVG9MNUJjOWNaSmNhUjhlM3dkRmNUbGtDekVjMDdCdExpaWpERzhCUXN4cjE1LU5NWUdjUjNiYk9PT2ZYMU1zZHdYX0pmcjRCaTNQS25ibm9hRmc?oc=5"
+        },
+        {
+          "source": "Portal do Holanda",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmdNY184Y0drY053MzFQWGlzOVpTLWtTNjgxVzN6RUhLbHMtT0VmQ00tQ01Ccm1EQ0pKaHZqZm9nWkdvWUhEUndUN0prYng0MFV6dTQ3c28wTUNfajZ2SDc0TU8zd2RweHNodG1WaVk0Ql92NFFIU2JzVzFKdUVZUTducFAzYlNiZG5BUUVoYk5rV3EyQkVXdzI0ajFvYVhPM040M3FHY0FnT05IUTFDVHBPUDhqZkU?oc=5"
+        }
+      ]
     }
   ],
   "results": [
