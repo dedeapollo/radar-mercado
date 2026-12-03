@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:19:45.087371+00:00",
+  "generated_at": "2026-12-03T12:05:26.026437+00:00",
   "items": [
     {
       "competitor_group": "BTG Pactual",
@@ -5006,6 +5006,29 @@
       "trigger_reason": null,
       "why_it_matters": "XP amplia acesso a investimentos globais, pressionando concorrentes em oferta de diversificação internacional no varejo.",
       "relevance": "média",
+      "also_reported_by": []
+    },
+    {
+      "competitor_group": "Bradesco/Ágora",
+      "matched_alias": "Ágora investimentos",
+      "title": "Ágora leva a mesa de operações para o app - Brazil Journal",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1aWsweXhDYmJTT3FoNVVHRDlibURVUFBURUVaeEFRZjBFYmNLRko3M0pUYVd2bjdZOVZjWDRmVWhUNHNlWk9EVUZycm5vZm5LZDVrY3A0N1BFd0F0cml5bUlhRFg3cVNGNWM1VURnSWV2OXJ6OVNOSUVxUGgwTHc?oc=5",
+      "source": "Brazil Journal",
+      "published_at": "2026-12-02T12:11:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFB1aWsweXhDYmJTT3FoNVVHRDlibURVUFBURUVaeEFRZjBFYmNLRko3M0pUYVd2bjdZOVZjWDRmVWhUNHNlWk9EVUZycm5vZm5LZDVrY3A0N1BFd0F0cml5bUlhRFg3cVNGNWM1VURnSWV2OXJ6OVNOSUVxUGgwTHc?oc=5\" target=\"_blank\">Ágora leva a mesa de operações para o app</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Brazil Journal</font>",
+      "source_indices": [
+        78
+      ],
+      "primary_index": 78,
+      "axes": [
+        "RV/Trading",
+        "Tecnologia"
+      ],
+      "confirmation": "confirmado",
+      "daily_trigger": true,
+      "trigger_reason": "LANC",
+      "why_it_matters": "Ágora leva a mesa de operações para o app, elevando a experiência de trading no mobile do Bradesco — movimento direto no CX e na plataforma de RV que concorre com o home broker das demais corretoras.",
+      "relevance": "alta",
       "also_reported_by": []
     }
   ],
