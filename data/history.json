@@ -8269,5 +8269,28 @@
     "why_it_matters": "Ágora leva a mesa de operações para o app, elevando a experiência de trading no mobile do Bradesco — movimento direto no CX e na plataforma de RV que concorre com o home broker das demais corretoras.",
     "relevance": "alta",
     "also_reported_by": []
+  },
+  {
+    "competitor_group": "BTG Pactual",
+    "matched_alias": "BTG Pactual",
+    "title": "Simulador do BTG Pactual monta carteira de investimentos a partir de valor, aportes e prazo - Exame",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObHExZ254eE93bll2T1NfZWhkN0FZTlZZamp4UlhOaUw5blNIVlVIa042SnJkdEFfekV1Ymd4UkF0NGN1UE1SMnFEN25DN1dKLVRLdGM0ZFZDMXotZjBqeHBBXzBkcWtpLTkwS0ZOSHpvajZGSGpjV2h2MXF6alVQVmtJV3BOR3BpYm14TUFNaHludWl2Tzk0OGFqUmhFMUxaLVo3U054bFBNRUtWZEl6RlRPS0I4dWlPTVZUNDZDaklsVmNiZExDYQ?oc=5",
+    "source": "Exame",
+    "published_at": "2026-12-03T12:10:30+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxObHExZ254eE93bll2T1NfZWhkN0FZTlZZamp4UlhOaUw5blNIVlVIa042SnJkdEFfekV1Ymd4UkF0NGN1UE1SMnFEN25DN1dKLVRLdGM0ZFZDMXotZjBqeHBBXzBkcWtpLTkwS0ZOSHpvajZGSGpjV2h2MXF6alVQVmtJV3BOR3BpYm14TUFNaHludWl2Tzk0OGFqUmhFMUxaLVo3U054bFBNRUtWZEl6RlRPS0I4dWlPTVZUNDZDaklsVmNiZExDYQ?oc=5\" target=\"_blank\">Simulador do BTG Pactual monta carteira de investimentos a partir de valor, aportes e prazo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Exame</font>",
+    "source_indices": [
+      54
+    ],
+    "primary_index": 54,
+    "axes": [
+      "Produtos Novos",
+      "Tecnologia"
+    ],
+    "confirmation": "confirmado",
+    "daily_trigger": true,
+    "trigger_reason": "LANC",
+    "why_it_matters": "O simulador de carteira do BTG automatiza a alocação a partir de valor, aportes e prazo, uma ferramenta de CX/produto que pode reduzir atrito no onboarding de investidores e pressionar corretoras a oferecer planejamento automatizado.",
+    "relevance": "alta",
+    "also_reported_by": []
   }
 ]
