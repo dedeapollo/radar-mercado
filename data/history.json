@@ -8292,5 +8292,27 @@
     "why_it_matters": "O simulador de carteira do BTG automatiza a alocação a partir de valor, aportes e prazo, uma ferramenta de CX/produto que pode reduzir atrito no onboarding de investidores e pressionar corretoras a oferecer planejamento automatizado.",
     "relevance": "alta",
     "also_reported_by": []
+  },
+  {
+    "competitor_group": "XP/Clear/Rico",
+    "matched_alias": "XP Investimentos",
+    "title": "XP amplia oferta de previdência privada com novos fundos e estratégias de aportes - InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3ZyOFBmalR0YUJGd1F0R1Y2STFBSUlTVndlaDNhVzAtZWh1U3Y5LU8zdFFpcWVkZEFidGI3cEhrcEYwT1hOTURyal9JXy1mOXNuczdVdW11LTEwbEJmQUMtSUh3bURUcHFkRHducExaem94Y3lHbVJvbWpZd3FyV0NlcjdPNTJSdmx3Z09VcGdmYXFmaXdDYnVHd9IBoAFBVV95cUxOZ21wZ1kwUGxzNlpxTUJsWGVqWGFEbE1odDNFZ3lKNkw2ZkowQ29Ib1pvZm1LdEkyN3EwU21sdmZVSnpHejZRc01CMmlPS0JkLS0zeE5RRHR5YkszS251UHVvZkI0RXZmQVNtald6YS0xdTIxN2NKR3FMRjYySW1zamtZYWhZRTduUnc5Ymc3VTlkVlFSSUxCMjgtanBwZWtD?oc=5",
+    "source": "InfoMoney",
+    "published_at": "2026-12-02T19:27:39+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3ZyOFBmalR0YUJGd1F0R1Y2STFBSUlTVndlaDNhVzAtZWh1U3Y5LU8zdFFpcWVkZEFidGI3cEhrcEYwT1hOTURyal9JXy1mOXNuczdVdW11LTEwbEJmQUMtSUh3bURUcHFkRHducExaem94Y3lHbVJvbWpZd3FyV0NlcjdPNTJSdmx3Z09VcGdmYXFmaXdDYnVHd9IBoAFBVV95cUxOZ21wZ1kwUGxzNlpxTUJsWGVqWGFEbE1odDNFZ3lKNkw2ZkowQ29Ib1pvZm1LdEkyN3EwU21sdmZVSnpHejZRc01CMmlPS0JkLS0zeE5RRHR5YkszS251UHVvZkI0RXZmQVNtald6YS0xdTIxN2NKR3FMRjYySW1zamtZYWhZRTduUnc5Ymc3VTlkVlFSSUxCMjgtanBwZWtD?oc=5\" target=\"_blank\">XP amplia oferta de previdência privada com novos fundos e estratégias de aportes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoMoney</font>",
+    "source_indices": [
+      28
+    ],
+    "primary_index": 28,
+    "axes": [
+      "Produtos Novos"
+    ],
+    "confirmation": "confirmado",
+    "daily_trigger": true,
+    "trigger_reason": "LANC",
+    "why_it_matters": "XP amplia o portfólio de previdência com novos fundos e estratégias de aporte, pressionando concorrentes a reforçar a oferta de previdência para reter clientes de longo prazo.",
+    "relevance": "alta",
+    "also_reported_by": []
   }
 ]
