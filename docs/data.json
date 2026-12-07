@@ -1,29 +1,6 @@
 {
-  "generated_at": "2026-12-06T18:19:49.434127+00:00",
+  "generated_at": "2026-12-07T23:25:03.162001+00:00",
   "items": [
-    {
-      "competitor_group": "Nubank/NuInvest",
-      "matched_alias": "Nubank",
-      "title": "Pix do Nubank fora do ar? Clientes relatam instabilidade nesta sexta-feira - GZH",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQXNtcV9FWnBXWXpjWkQzeWduZ2Y0OVJtODhSQWhCYkFjV0ZmOF9iLXlVMEhlQlNRdXhRNERrX29hcEFZQnA4dXRvLVN2S3kwbUVSMVBWUW9uYWVhRS1oSi13VU5fMWFVYVdBb0ktX2R5VGdtLXZMWC1RVDRVXzhVUTdTZllGUHBjc2ctdWticlVqZWFSN1RaOVB0R1BUc2xlRWNzc0ZTQ0FSelVXS3VFbklyeWhLQVI3d0NFS0JMZzNuV3RqOU9sTWg3QXZQZk9FaXpvZzF3dE1QR1IwbXhnTHN3OG5nWEI2bmxVV2NSTTZiX0RzWHc?oc=5",
-      "source": "GZH",
-      "published_at": "2026-09-08T05:12:41+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQXNtcV9FWnBXWXpjWkQzeWduZ2Y0OVJtODhSQWhCYkFjV0ZmOF9iLXlVMEhlQlNRdXhRNERrX29hcEFZQnA4dXRvLVN2S3kwbUVSMVBWUW9uYWVhRS1oSi13VU5fMWFVYVdBb0ktX2R5VGdtLXZMWC1RVDRVXzhVUTdTZllGUHBjc2ctdWticlVqZWFSN1RaOVB0R1BUc2xlRWNzc0ZTQ0FSelVXS3VFbklyeWhLQVI3d0NFS0JMZzNuV3RqOU9sTWg3QXZQZk9FaXpvZzF3dE1QR1IwbXhnTHN3OG5nWEI2bmxVV2NSTTZiX0RzWHc?oc=5\" target=\"_blank\">Pix do Nubank fora do ar? Clientes relatam instabilidade nesta sexta-feira</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GZH</font>",
-      "channel": "incident",
-      "source_indices": [
-        47
-      ],
-      "primary_index": 47,
-      "axes": [
-        "Tecnologia"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": true,
-      "trigger_reason": "INC",
-      "why_it_matters": "Instabilidade no Pix do Nubank, mesmo que fora do escopo de investimentos, pode gerar percepção negativa sobre a confiabilidade da plataforma, impactando indiretamente a confiança em seus serviços de investimento.",
-      "relevance": "alta",
-      "also_reported_by": []
-    },
     {
       "competitor_group": "XP/Clear/Rico",
       "matched_alias": "XP Investimentos",
@@ -65,29 +42,6 @@
       "daily_trigger": true,
       "trigger_reason": "REG",
       "why_it_matters": "O questionamento da CVM sobre a prática de compra de imóveis com emissão de cotas de FIIs pode gerar mudanças regulatórias que afetem a estruturação de produtos similares em outras corretoras.",
-      "relevance": "alta",
-      "also_reported_by": []
-    },
-    {
-      "competitor_group": "Genial",
-      "matched_alias": "Genial Investimentos",
-      "title": "Genial alcança marca de 100 mil usuários em assistente de IA para serviços e investimentos - TI INSIDE Online",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRU9uX3Q1dy1BZ2xOc2NYMnFtUnEwbXhQLW1zZE5YUTVVQlVUamdmcW9FVUZZVlhHX2NleWFRQW52X2dhbHcteGNDWEFmVnhhejJTVW5vTUFoRGtfbmdMRWtiMUUzeHFramNTN0o0WDVFZ0Y2TnpUOTRjX0dHWE9vNFlaekM2d0h4QnkzTFpRUEhGNEdPakhpdTVhQjFIYnhRRW9sQnJ0d3RWMEJmWWY5MlZ6dGRmM2ZISFpabndFZDM3ZDZr?oc=5",
-      "source": "TI INSIDE Online",
-      "published_at": "2026-09-08T21:19:30+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNRU9uX3Q1dy1BZ2xOc2NYMnFtUnEwbXhQLW1zZE5YUTVVQlVUamdmcW9FVUZZVlhHX2NleWFRQW52X2dhbHcteGNDWEFmVnhhejJTVW5vTUFoRGtfbmdMRWtiMUUzeHFramNTN0o0WDVFZ0Y2TnpUOTRjX0dHWE9vNFlaekM2d0h4QnkzTFpRUEhGNEdPakhpdTVhQjFIYnhRRW9sQnJ0d3RWMEJmWWY5MlZ6dGRmM2ZISFpabndFZDM3ZDZr?oc=5\" target=\"_blank\">Genial alcança marca de 100 mil usuários em assistente de IA para serviços e investimentos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TI INSIDE Online</font>",
-      "source_indices": [
-        65
-      ],
-      "primary_index": 65,
-      "axes": [
-        "Tecnologia",
-        "Produtos Novos"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": true,
-      "trigger_reason": "LANC",
-      "why_it_matters": "Atingir 100 mil usuários no assistente de IA da Genial demonstra a adoção de tecnologia no atendimento a investidores, pressionando concorrentes a acelerarem suas próprias iniciativas de IA para não ficarem para trás.",
       "relevance": "alta",
       "also_reported_by": []
     },
@@ -5030,6 +4984,59 @@
       "trigger_reason": "LANC",
       "why_it_matters": "XP amplia o portfólio de previdência com novos fundos e estratégias de aporte, pressionando concorrentes a reforçar a oferta de previdência para reter clientes de longo prazo.",
       "relevance": "alta",
+      "also_reported_by": []
+    },
+    {
+      "competitor_group": "Bradesco/Ágora",
+      "matched_alias": "Ágora investimentos",
+      "title": "Ágora Lança Novo Aplicativo Com Ferramentas Avançadas Para Investir Em Renda Variável - Forbes Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSklfT2FQUGp0X2hkOUFDbVpjRzYzcm9FMmxEbEFjZ3pPN2lqOW9HRm9INGNYSHJmNVFFYW5BU3JxSHBBNEVHaXRSRThva1NuZFdBOTZKRTdtY0lBRWZtckZ0NnpQb2FtQjBTYXZiRFlTMGc5Z21kUVIwQ3o0Ym04ejA1VG9GSWlXR05STWRlWjZLSGQyZXhjMU5sU0hGdFlnMHhLd1R6aHk5SW9VTVNrYTY5N3JuVlBQYk1sNkhCa1FVeFAyVjlGVg?oc=5",
+      "source": "Forbes Brasil",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSklfT2FQUGp0X2hkOUFDbVpjRzYzcm9FMmxEbEFjZ3pPN2lqOW9HRm9INGNYSHJmNVFFYW5BU3JxSHBBNEVHaXRSRThva1NuZFdBOTZKRTdtY0lBRWZtckZ0NnpQb2FtQjBTYXZiRFlTMGc5Z21kUVIwQ3o0Ym04ejA1VG9GSWlXR05STWRlWjZLSGQyZXhjMU5sU0hGdFlnMHhLd1R6aHk5SW9VTVNrYTY5N3JuVlBQYk1sNkhCa1FVeFAyVjlGVg?oc=5\" target=\"_blank\">Ágora Lança Novo Aplicativo Com Ferramentas Avançadas Para Investir Em Renda Variável</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes Brasil</font>",
+      "source_indices": [
+        26,
+        28
+      ],
+      "primary_index": 26,
+      "axes": [
+        "Produtos Novos",
+        "RV/Trading",
+        "Tecnologia"
+      ],
+      "confirmation": "confirmado",
+      "daily_trigger": true,
+      "trigger_reason": "LANC",
+      "why_it_matters": "Novo app da Ágora integra análise e negociação de renda variável no celular, elevando a paridade competitiva em experiência de trading mobile e pressionando a mesa de RV das demais corretoras.",
+      "relevance": "alta",
+      "also_reported_by": [
+        {
+          "source": "Acionista.com.br",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yUGRGY2hUdHFSWENjLWxnV0ltODdObVFQRTJMaU9meG1iME5hSVZ5cGhmV0VjMm9MMk1maXBZdzljLTVWUUlRSklwemJmV2gwckVCdjM4aDdIaTBoZURlRTZTcUNDZVBpVGN0d2JDYw?oc=5"
+        }
+      ]
+    },
+    {
+      "competitor_group": "XP/Clear/Rico",
+      "matched_alias": "XP Investimentos",
+      "title": "XP e Microsoft lançam programa de formação de assessores com inteligência artificial - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2ZtMUJDcFd1T0xwMVB4R1o3dUVlNXRfeG9NY0xEekZBU3ZXV3Nna2V2eHVTam41eVVzRHQySDJENnJFUHdLdjBxOVhsX1VmSFdUZ05pc0VJaVpMYTBlRHN0bWNMQWNLN1M3d2J6VHkyNThpc3pYS2FUVUdibUY4UUp6YVRla0dPdkHSAY8BQVVfeXFMTmJEUUZZa1ZGNFZtR3J6eU9OOGcya1NQVXppR3M0THJjbEF3Z1VYcXBhMnEtdWp2d21iYmNxNkNDSUh2OG82WjhaT0RqTUl4MW9pWC1NT3ZNQWJET1BhbEYwVkswM3Z6N2x5QjJMZkotZy1ON0VWaHZQVUV0a3NfS2VGMzU5ZU1wNnRHTTZLM2s?oc=5",
+      "source": "InfoMoney",
+      "published_at": "2026-12-07T18:39:08+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2ZtMUJDcFd1T0xwMVB4R1o3dUVlNXRfeG9NY0xEekZBU3ZXV3Nna2V2eHVTam41eVVzRHQySDJENnJFUHdLdjBxOVhsX1VmSFdUZ05pc0VJaVpMYTBlRHN0bWNMQWNLN1M3d2J6VHkyNThpc3pYS2FUVUdibUY4UUp6YVRla0dPdkHSAY8BQVVfeXFMTmJEUUZZa1ZGNFZtR3J6eU9OOGcya1NQVXppR3M0THJjbEF3Z1VYcXBhMnEtdWp2d21iYmNxNkNDSUh2OG82WjhaT0RqTUl4MW9pWC1NT3ZNQWJET1BhbEYwVkswM3Z6N2x5QjJMZkotZy1ON0VWaHZQVUV0a3NfS2VGMzU5ZU1wNnRHTTZLM2s?oc=5\" target=\"_blank\">XP e Microsoft lançam programa de formação de assessores com inteligência artificial</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoMoney</font>",
+      "source_indices": [
+        1
+      ],
+      "primary_index": 1,
+      "axes": [
+        "Tecnologia",
+        "Produtos Novos"
+      ],
+      "confirmation": "confirmado",
+      "daily_trigger": false,
+      "trigger_reason": null,
+      "why_it_matters": "Programa de formação de assessores com IA sinaliza investimento da XP em produtividade do canal de distribuição, contexto competitivo para captação, mas sem mudança direta ao cliente investidor.",
+      "relevance": "média",
       "also_reported_by": []
     }
   ],
