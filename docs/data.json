@@ -1,94 +1,6 @@
 {
-  "generated_at": "2026-12-07T23:25:03.162001+00:00",
+  "generated_at": "2026-12-08T21:37:01.170967+00:00",
   "items": [
-    {
-      "competitor_group": "XP/Clear/Rico",
-      "matched_alias": "XP Investimentos",
-      "title": "XP Private põe o \"pé na estrada\" em busca de fortunas regionais e acirra a disputa em wealth - NeoFeed",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGk1WnlKYThQQVNYWk9KN2NyOThESDRNZEpGNENzWmI1aFdrcklNTUx5LXNiUVVncEJVU2hqbFNxWnhyblhwVHpIaS1Vd2lBUDYxdXZrTWJTY192bTZIMElPaG41SXluSmpTamFSNVZwQUVNV1BTb2NsOGI3SEtTY0IyVy1JaGpORmtpc1V1eV8tNUNmM0JWQnNHSEdTQ3owUGRjZUprZmF3bXFId2hrLVhEV1E4VzBhZVpMOFI4ZnJsWEdEWFRzT2NIYzM?oc=5",
-      "source": "NeoFeed",
-      "published_at": "2026-09-09T10:56:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGk1WnlKYThQQVNYWk9KN2NyOThESDRNZEpGNENzWmI1aFdrcklNTUx5LXNiUVVncEJVU2hqbFNxWnhyblhwVHpIaS1Vd2lBUDYxdXZrTWJTY192bTZIMElPaG41SXluSmpTamFSNVZwQUVNV1BTb2NsOGI3SEtTY0IyVy1JaGpORmtpc1V1eV8tNUNmM0JWQnNHSEdTQ3owUGRjZUprZmF3bXFId2hrLVhEV1E4VzBhZVpMOFI4ZnJsWEdEWFRzT2NIYzM?oc=5\" target=\"_blank\">XP Private põe o \"pé na estrada\" em busca de fortunas regionais e acirra a disputa em wealth</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NeoFeed</font>",
-      "source_indices": [
-        0
-      ],
-      "primary_index": 0,
-      "axes": [
-        "Produtos Novos"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": false,
-      "trigger_reason": null,
-      "why_it_matters": "A expansão da XP Private para regiões fora dos grandes centros intensifica a disputa por clientes de alta renda, pressionando as demais corretoras a reforçarem suas estratégias de wealth management.",
-      "relevance": "média",
-      "also_reported_by": []
-    },
-    {
-      "competitor_group": "XP/Clear/Rico",
-      "matched_alias": "XP Investimentos",
-      "title": "CVM questiona compras de imóveis com emissão de cotas dos fundos imobiliários XPML11 e GGRC11 - Estadão",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdVF3SnBLR0FvRGJCVFlkNHRWVmNXakI0SUd3U0FQcXFZMm9UUXkzMVlJRVFVRlYxTTRCcE9TQkNvQ1l2RGs2WXQybGwxdUVybEtRS1Bwbno0V21rU1E5T2lIclpYeXpib29NdHJLMEMwQnFzQ0E2ZnJhR2NDd3JVUEJKcDZXNktZN2l2dHRZZHg1eXlmdkpXamNkQzdESVo5OW01VjRyV1JmV1BFRU5rdm1DcUtYTXNyYlVYUG5rOW9RcExGZzhTb0Rsa1NkampSRzdldzNWWFh3cWdRQUZ2NzgzZDBEVFE1Z1E?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-09-09T12:43:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdVF3SnBLR0FvRGJCVFlkNHRWVmNXakI0SUd3U0FQcXFZMm9UUXkzMVlJRVFVRlYxTTRCcE9TQkNvQ1l2RGs2WXQybGwxdUVybEtRS1Bwbno0V21rU1E5T2lIclpYeXpib29NdHJLMEMwQnFzQ0E2ZnJhR2NDd3JVUEJKcDZXNktZN2l2dHRZZHg1eXlmdkpXamNkQzdESVo5OW01VjRyV1JmV1BFRU5rdm1DcUtYTXNyYlVYUG5rOW9RcExGZzhTb0Rsa1NkampSRzdldzNWWFh3cWdRQUZ2NzgzZDBEVFE1Z1E?oc=5\" target=\"_blank\">CVM questiona compras de imóveis com emissão de cotas dos fundos imobiliários XPML11 e GGRC11</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Estadão</font>",
-      "source_indices": [
-        5
-      ],
-      "primary_index": 5,
-      "axes": [
-        "Risco/Regulação"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": true,
-      "trigger_reason": "REG",
-      "why_it_matters": "O questionamento da CVM sobre a prática de compra de imóveis com emissão de cotas de FIIs pode gerar mudanças regulatórias que afetem a estruturação de produtos similares em outras corretoras.",
-      "relevance": "alta",
-      "also_reported_by": []
-    },
-    {
-      "competitor_group": "Nubank/NuInvest",
-      "matched_alias": "Nubank",
-      "title": "Ex-Nubank querem levar serviço de milionários a quem tem R$ 250 mil; Bartunek entra no projeto - Estadão",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMkVTOTlKbVNrR0ZpeGtYSkU5WWRsdGlhS3ltaERzSUZnUUQ4LUxOYzRRSFJMQ3hzU3ZENUlPTl9UNzJyd2FVRy1ldlVUVGJrcm1SSFZPM0dSZkYxLXFxd19SdDJ5WFhXYWhEUUtERHI4UkU5UXFJVW9xN0JSeklMMmc3UUJYaTZ3U3RxaUFkckJqUGVoMXRSOVhJNEFKZHg1OTNveGhhd2VGZUdXdVhKc3BLcnNXbFVsdG95Vk92OHBxd2ZIZk1FY3VCNkxVc053dzJvNl9rdjVxMTJ6U183RkpKcXHSAeoBQVVfeXFMTXRBMlhIaU1KeTdOUE5hbHFMNnpGaTJzQ0dDQTBadTFfQTdXUGxtV0NuU0M2VS1JbVY4VlRuWjZNRVlNYzA0Y19pd3hNVFpOOHVmTzZXTkpCdDF0elVBTWl1Q3FVSTdFcTY1Q0FKOG9rcm5LaTQ0UXp3V19Zc0h5ODkzMjNqc0dKaDlIU2Y0dWxJakpjdG5HZXhLbC1JQklvdEMySG9jTElQdVF2emU1U2lucUtZcmRlSU5PMkt2dnl2R3BCaWlGMXNZZkdTY3NQQ2RCRzFaM3R4UnB4UkJxR1IxODZ4V1pMcDdB?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-09-09T12:30:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMkVTOTlKbVNrR0ZpeGtYSkU5WWRsdGlhS3ltaERzSUZnUUQ4LUxOYzRRSFJMQ3hzU3ZENUlPTl9UNzJyd2FVRy1ldlVUVGJrcm1SSFZPM0dSZkYxLXFxd19SdDJ5WFhXYWhEUUtERHI4UkU5UXFJVW9xN0JSeklMMmc3UUJYaTZ3U3RxaUFkckJqUGVoMXRSOVhJNEFKZHg1OTNveGhhd2VGZUdXdVhKc3BLcnNXbFVsdG95Vk92OHBxd2ZIZk1FY3VCNkxVc053dzJvNl9rdjVxMTJ6U183RkpKcXHSAeoBQVVfeXFMTXRBMlhIaU1KeTdOUE5hbHFMNnpGaTJzQ0dDQTBadTFfQTdXUGxtV0NuU0M2VS1JbVY4VlRuWjZNRVlNYzA0Y19pd3hNVFpOOHVmTzZXTkpCdDF0elVBTWl1Q3FVSTdFcTY1Q0FKOG9rcm5LaTQ0UXp3V19Zc0h5ODkzMjNqc0dKaDlIU2Y0dWxJakpjdG5HZXhLbC1JQklvdEMySG9jTElQdVF2emU1U2lucUtZcmRlSU5PMkt2dnl2R3BCaWlGMXNZZkdTY3NQQ2RCRzFaM3R4UnB4UkJxR1IxODZ4V1pMcDdB?oc=5\" target=\"_blank\">Ex-Nubank querem levar serviço de milionários a quem tem R$ 250 mil; Bartunek entra no projeto</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Estadão</font>",
-      "source_indices": [
-        67
-      ],
-      "primary_index": 67,
-      "axes": [
-        "Produtos Novos"
-      ],
-      "confirmation": "especulativo",
-      "daily_trigger": false,
-      "trigger_reason": null,
-      "why_it_matters": "A possível entrada de um novo player, formado por ex-Nubank, no segmento de alta renda com investimento mínimo de R$ 250 mil pode aumentar a competição por clientes wealth, desafiando as estratégias atuais das corretoras.",
-      "relevance": "média",
-      "also_reported_by": []
-    },
-    {
-      "competitor_group": "XP/Clear/Rico",
-      "matched_alias": "XP Investimentos",
-      "title": "CVM questiona compras de imóveis com emissão de cotas dos fundos imobiliários XPML11 e GGRC11 - Estadão",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdVF3SnBLR0FvRGJCVFlkNHRWVmNXakI0SUd3U0FQcXFZMm9UUXkzMVlJRVFVRlYxTTRCcE9TQkNvQ1l2RGs2WXQybGwxdUVybEtRS1Bwbno0V21rU1E5T2lIclpYeXpib29NdHJLMEMwQnFzQ0E2ZnJhR2NDd3JVUEJKcDZXNktZN2l2dHRZZHg1eXlmdkpXamNkQzdESVo5OW01VjRyV1JmV1BFRU5rdm1DcUtYTXNyYlVYUG5rOW9RcExGZzhTb0Rsa1NkampSRzdldzNWWFh3cWdRQUZ2NzgzZDBEVFE1Z1HSAe8BQVVfeXFMTy1kNjlSdkl3YXZzMkFPT2k1eTBoUXA5ZFhWNG9acEVTUWFWN1RBb0h5Y0M5UzNER0dhdUZ2b0N5bmV5bHVMNUF6d0dITlJpSUNoc194cGxzRkVva3IwcVFsMl9JUGVpRjNOLS1OTzJRN01HVm83QllEdk1zOXFva2pNYlVVTW1SR1lId2RrRlhVa2dtLUpHYjVwTzRWZFp1SHRWRGxuMm9SQ0x3TDhsdUV4MEpmcGJYdGtzZVFwR2NkdWZGbVZkdDRfcloxY0xFMzYzY0J3QnUwWFZXSi0wUE1SYkdReGwwT3hWT0k4TzQ?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-09-09T12:43:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdVF3SnBLR0FvRGJCVFlkNHRWVmNXakI0SUd3U0FQcXFZMm9UUXkzMVlJRVFVRlYxTTRCcE9TQkNvQ1l2RGs2WXQybGwxdUVybEtRS1Bwbno0V21rU1E5T2lIclpYeXpib29NdHJLMEMwQnFzQ0E2ZnJhR2NDd3JVUEJKcDZXNktZN2l2dHRZZHg1eXlmdkpXamNkQzdESVo5OW01VjRyV1JmV1BFRU5rdm1DcUtYTXNyYlVYUG5rOW9RcExGZzhTb0Rsa1NkampSRzdldzNWWFh3cWdRQUZ2NzgzZDBEVFE1Z1HSAe8BQVVfeXFMTy1kNjlSdkl3YXZzMkFPT2k1eTBoUXA5ZFhWNG9acEVTUWFWN1RBb0h5Y0M5UzNER0dhdUZ2b0N5bmV5bHVMNUF6d0dITlJpSUNoc194cGxzRkVva3IwcVFsMl9JUGVpRjNOLS1OTzJRN01HVm83QllEdk1zOXFva2pNYlVVTW1SR1lId2RrRlhVa2dtLUpHYjVwTzRWZFp1SHRWRGxuMm9SQ0x3TDhsdUV4MEpmcGJYdGtzZVFwR2NkdWZGbVZkdDRfcloxY0xFMzYzY0J3QnUwWFZXSi0wUE1SYkdReGwwT3hWT0k4TzQ?oc=5\" target=\"_blank\">CVM questiona compras de imóveis com emissão de cotas dos fundos imobiliários XPML11 e GGRC11</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Estadão</font>",
-      "source_indices": [
-        9
-      ],
-      "primary_index": 9,
-      "axes": [
-        "Risco/Regulação"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": false,
-      "trigger_reason": null,
-      "why_it_matters": "Questionamento da CVM sobre compras de imóveis com emissão de cotas de FIIs geridos pela XP pode afetar a percepção de governança dos produtos de renda variável listados pela casa. É sinal regulatório relevante para quem distribui FIIs no varejo.",
-      "relevance": "média",
-      "also_reported_by": []
-    },
     {
       "competitor_group": "BTG Pactual",
       "matched_alias": "BTG Pactual",
@@ -149,39 +61,6 @@
         {
           "source": "BPMoney",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFJSWjFKMXRYcFUxWVBvcTJOZ3dQSXlpTzd2WWR4MmJ4MkJ0TVJlVVZ0Tlc0VnF0QVFtRnh6Y1p5cENiak9MajdobXVCWk1vSl9OUjU1SjFrdWoxTmpxR0JTQW9kbkZ4czY5c19EbE02d3NnV3JqdWljZndfamtFNVpIQi1IeURoNFFkQm9KUmx2QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "competitor_group": "BTG Pactual",
-      "matched_alias": "BTG Pactual",
-      "title": "Juiz determina que BTG mantenha contrato com Apex - ES Hoje",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qTnpJdWMxSkJhYUZ4OGdjRFB2RUplQ2R5NG5BUlIwRnViZmVjVmxHSFJNeU1hNmFxdzAyX0lxd0wxbDlQQzRnc3RXekVudWhETWdwNFNUYmVIcXc3d01GbC1MRTlONjR1OUNDRTFhTUd4U0lVRFgxNzBFOEo?oc=5",
-      "source": "ES Hoje",
-      "published_at": "2026-09-09T18:37:53+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9qTnpJdWMxSkJhYUZ4OGdjRFB2RUplQ2R5NG5BUlIwRnViZmVjVmxHSFJNeU1hNmFxdzAyX0lxd0wxbDlQQzRnc3RXekVudWhETWdwNFNUYmVIcXc3d01GbC1MRTlONjR1OUNDRTFhTUd4U0lVRFgxNzBFOEo?oc=5\" target=\"_blank\">Juiz determina que BTG mantenha contrato com Apex</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ES Hoje</font>",
-      "source_indices": [
-        37,
-        58,
-        63
-      ],
-      "primary_index": 58,
-      "axes": [
-        "Risco/Regulação"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": false,
-      "trigger_reason": null,
-      "why_it_matters": "A disputa judicial entre BTG e Apex Partners envolve gestão de fundos e substituição de gestor, com potencial de afetar cotistas e a reputação da área de asset. É risco de negócio de investimentos, ainda que não toque diretamente o cliente de varejo.",
-      "relevance": "média",
-      "also_reported_by": [
-        {
-          "source": "A Gazeta",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSXNHbjlnSDFQXzdiYkI4UWs1ZjlERWI4V3NIWlRabVh4bm9nZkVjVksxT19PNnR0NnRvWXhDRXFjRFZJeWE5dUh5MXBHaHExSTZNRUVIbXZmX29ZV0RGQVplaG96ek81RmFUR3ZWSm1vcVRsWUZQTEFuTUFvX1BmWG1ONXI5d18zaEphdnM5Z0Jabm9PYUpmdF9PVUFyYkg4?oc=5"
-        },
-        {
-          "source": "Painel Político",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYmNiR3Z1R0dYOEVVczU0ZVJpZFpBTWFuSl9vajdLQjJDeVRwaGFoUzI5YlY4WWdNLUhvdzRqUmFza3M2bnZBRFNFRnVsYWhQLWpHd0VaZnBCTUJzVVoyMkdkZEF4Rm5TWHc3VG15NGNRM3pjVTB1X3dsa01ZWFFwWExZTlhDTXV2?oc=5"
         }
       ]
     },
@@ -5038,6 +4917,36 @@
       "why_it_matters": "Programa de formação de assessores com IA sinaliza investimento da XP em produtividade do canal de distribuição, contexto competitivo para captação, mas sem mudança direta ao cliente investidor.",
       "relevance": "média",
       "also_reported_by": []
+    },
+    {
+      "competitor_group": "BTG Pactual",
+      "matched_alias": "BTG Pactual",
+      "title": "Decade abre envio de ordens via BTG e lança plano de R$ 50 - Let's Money",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zRlk2M0xlNHg1RkRsdWE3N1ZMVWlsdHFNUVV0TFZEalBRQzI4RC1kZ3JtM05HeEJLR1BmcWJ0bWpTWGxWcDNGSzVyRWdNYVNyWncxZ3JpN3VqbnhxRTVBZGl0Q2JmYlJsRTJDN0xWaUY4V2xXTFZMZEZKNnQ2QQ?oc=5",
+      "source": "Let's Money",
+      "published_at": "2026-12-08T13:56:10+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9zRlk2M0xlNHg1RkRsdWE3N1ZMVWlsdHFNUVV0TFZEalBRQzI4RC1kZ3JtM05HeEJLR1BmcWJ0bWpTWGxWcDNGSzVyRWdNYVNyWncxZ3JpN3VqbnhxRTVBZGl0Q2JmYlJsRTJDN0xWaUY4V2xXTFZMZEZKNnQ2QQ?oc=5\" target=\"_blank\">Decade abre envio de ordens via BTG e lança plano de R$ 50</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Let's Money</font>",
+      "source_indices": [
+        38,
+        41
+      ],
+      "primary_index": 41,
+      "axes": [
+        "RV/Trading",
+        "Tecnologia",
+        "Produtos Novos"
+      ],
+      "confirmation": "confirmado",
+      "daily_trigger": true,
+      "trigger_reason": "LANC",
+      "why_it_matters": "A Decade passa a enviar ordens via BTG Pactual com execução por IA e lança plano de R$ 50, ampliando a distribuição de RV do BTG via assessoria digital e pressionando corretoras de varejo em preço e tecnologia.",
+      "relevance": "alta",
+      "also_reported_by": [
+        {
+          "source": "Bloomberg Línea Brasil",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWdHRXZOXzVlY1BJMVMyYlMzbE1wM1JxLVRnTnI0cDNjRlc3X3pkb2NqNURORDBvZ0ZNOXFrai04SmZrdmdIeUltNzBMbGNjNDgzck5mdWpiVU5EMndKTjNIckhLaUxQaWxIVGRVeFV3aHpyNy1kRVNTUFZoMENiR0l0NGIwZkI4OVhvbFpDb3hpZ1piNzByRjdSUFZHc0pJaFNKQ0pZanc5cnJob3VJNjZUOTVXRnF0VUpFQ2c1WjROaTBWQWfSAdoBQVVfeXFMTU95ejR4RHpGTGRadVlfSmhiQUl6dnhkR09OS3lmTXA5Y3ZWcFBoNkF3ckhTNGRhQWphNXNFV1FvQ0tMcnZ2NVZpTG9CeWcwZkFjc2xzRHJDWW51MDZsV21NZnBad0Y3Nk12eklQODFLQTZ2R01COXpac0hIR1B6TmNWX0FROEljYkhWNmJQV2pQTTJqSFdlOGg1SzJrNjU0d3FaVU8xWkZfM2ZCNHRueFM3SEVHWE1FVWRnR2s5UktSR2FQR3I5OG9oUU5qeVRXcG5xMnpJTU1ybWc?oc=5"
+        }
+      ]
     }
   ],
   "results": [
