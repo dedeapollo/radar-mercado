@@ -1,175 +1,6 @@
 {
-  "generated_at": "2026-12-08T21:37:01.170967+00:00",
+  "generated_at": "2026-12-10T00:24:00.547287+00:00",
   "items": [
-    {
-      "competitor_group": "BTG Pactual",
-      "matched_alias": "BTG Pactual",
-      "title": "PF manda intimar Galípolo, Campos Neto e André Esteves para dar depoimentos sobre Banco Master - G1",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYVhmNEVadWVpRDEwdW1VWXA4cWliamlTX3F5Rk02YTFvQ19Yd1Vsak5hZFR0REVqZnFuNGo0S21OUUZBS2MyR253NDBrYVo5WVI5M3E0ckF0ZXduM3p2UU9keDhqb2dwV1Y3bTlxQlQ0YWstc0U5U2RvVzdsSkxnNTV3dkpsdDBQN1Q3LWdFeDl5b0Q1OEtScUVNUlJYSjFDa3o5aUdSM3MxWGhnZkp1dUJ4cEFmTzI2dnlfeG1aU2pQYThPZnRVUDM4MzZOZ2ZCZEtKVi1PX0p4Vzh3dXI2QXBR0gHwAUFVX3lxTE1uZ2RVbEVBaE40U1l4RUpuVS1oMXFlVV9iWDF0dWtIMEhVdFdneGpybnczQU5HYUI5Z0lqWlRWS25sTllIUUlfVU43WGl5OWxUWHozbFA2Mmp6eWFpWmFwRWYxc20ycWFhT1V3cnd3c2FwcjRNVzJLRWpxanktSGRRTENYV1d0UUpncW9hd2pydDN0QlFnSmhLWkV1NWtJYmZhUmJqVWZNUUtxZG9Yek1sZ3FJbGlnM2EyZGpsdFM2Q255amw5Qk55bkJMWDNzUnBhUVhaaV9DMUpzcEt2N2lmc3lpeGxNYXlIOGNDVGhMeA?oc=5",
-      "source": "G1",
-      "published_at": "2026-09-09T21:43:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYVhmNEVadWVpRDEwdW1VWXA4cWliamlTX3F5Rk02YTFvQ19Yd1Vsak5hZFR0REVqZnFuNGo0S21OUUZBS2MyR253NDBrYVo5WVI5M3E0ckF0ZXduM3p2UU9keDhqb2dwV1Y3bTlxQlQ0YWstc0U5U2RvVzdsSkxnNTV3dkpsdDBQN1Q3LWdFeDl5b0Q1OEtScUVNUlJYSjFDa3o5aUdSM3MxWGhnZkp1dUJ4cEFmTzI2dnlfeG1aU2pQYThPZnRVUDM4MzZOZ2ZCZEtKVi1PX0p4Vzh3dXI2QXBR0gHwAUFVX3lxTE1uZ2RVbEVBaE40U1l4RUpuVS1oMXFlVV9iWDF0dWtIMEhVdFdneGpybnczQU5HYUI5Z0lqWlRWS25sTllIUUlfVU43WGl5OWxUWHozbFA2Mmp6eWFpWmFwRWYxc20ycWFhT1V3cnd3c2FwcjRNVzJLRWpxanktSGRRTENYV1d0UUpncW9hd2pydDN0QlFnSmhLWkV1NWtJYmZhUmJqVWZNUUtxZG9Yek1sZ3FJbGlnM2EyZGpsdFM2Q255amw5Qk55bkJMWDNzUnBhUVhaaV9DMUpzcEt2N2lmc3lpeGxNYXlIOGNDVGhMeA?oc=5\" target=\"_blank\">PF manda intimar Galípolo, Campos Neto e André Esteves para dar depoimentos sobre Banco Master</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">G1</font>",
-      "source_indices": [
-        32,
-        39,
-        47,
-        49,
-        51,
-        60,
-        69,
-        77,
-        80
-      ],
-      "primary_index": 49,
-      "axes": [
-        "Risco/Regulação"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": false,
-      "trigger_reason": null,
-      "why_it_matters": "A intimação de André Esteves no caso Master mantém o BTG no noticiário de risco reputacional e regulatório, o que pode pesar na confiança de clientes investidores e na relação com o regulador. Não é mudança de produto ou preço, mas é risco de marca relevante.",
-      "relevance": "média",
-      "also_reported_by": [
-        {
-          "source": "Valor Econômico",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdUtPN1FrTmRCVWdCMUdIMTRfM3dvZGFxZTdlQzNNYmQzdzRfWVRycDZLM3dVcVdXeEk1SDhKVllTWkJhdHBvd0dCZF9IMmMzUFJFY2kxYVBobHo3eE14ZTFyVVA0ckFjMzJZaTI3VXZvcTlYNVV1OU03dEJuMHRhV1RNakY0RVdhWVVWOXE5MmRrRWtwN2x4V3c1d0owVmlyWFpzekw0czlyY3pKMnl2ZFZkRW5WMUJQb3FfU0k0RmdJd2REdlUzRVpRU0ZScXfSAd4BQVVfeXFMT3MtVEdMUTFBTlg1MnR3UzVzRnNiX1czRWk0TGp5djBOdkpXcWxIVko0SEU0amRsb1lhVkRWdkJiODdnZmNQNXBmc213Sk5qbWJUTlp4ZEFHa25Tb3NQWmVjLTVBUUR3RElMR3NULTNtYTN5RkdUbkFvRXNuT2ttV0cxcl9NXzNud21fNEJiaHVXSnBzbjU2eV9RNUd1YmdLeGRMUnR1Q3dEd3I3cThNX3d6dTJHUmpmQ0xMazM1TnQzblFFOTVNbWJfdXhpNWpyQWFVck1BNnIxQ2RGVXJn?oc=5"
-        },
-        {
-          "source": "Poder360",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX0REci0zS1B4bUU2elFuWlNPcmJfVjVIaF9rc1BtRlJTa284Wmx2TDQ2ZGlJUzh4SlNXRUk0SDJyaVVLMUdTbEFhVUlCUGxTZmFVbTJHT2ZqTkxzS0hNTmw3X05ucU91WWlUeGJOdzczTnRxSVpmZTN4LXlkNWJNMzREVEYtTU9oaE1vYUZSMVVuUy1PT2pGSXZQVUR6dlF1R3puM0N0VQ?oc=5"
-        },
-        {
-          "source": "CartaCapital",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSGw3NEVtb28xc1hqTzhCd1N6czZPV2xfSWtMRVZPWFpOazYwNVc5V2JvNjU5M212ZF9rbTVVWTA2UlVMbjZJVTZhV1BydVRxTnV3c1MxVGg5M2xzeENsbHJ2VXBXTWxCMVZZeXdBWUJkcmtLWGFRLWU4M1YxVHBYaXZpOUFhSTVzR2oxZERvMXZZTGVjczJ0alUxNER4QXFKdHNUMUdMS2JVMGR4WEdYMlBZS1FYdw?oc=5"
-        },
-        {
-          "source": "Estadão",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTzVaZEdyV0Z5a0EzWERSNmdGbWoya21sc20wSFFWOG1ZLXhGamY3WC1tUFJQanByWFEzLTkzNjVzVjVoVFU5RDhsU0lJYkdTcWFsZkowTW11bUk5S2lDMmZoVHJRdTlOelNjQjR3ZVlzWmNGdXZxbnZmaDR1TVZ4Rk1GNjBQYVdVUWVPWkpSNHlTWF95T0k4UGtYbnFnR3JkU2l0dVNueDZCMC1JemJGMWl6dlVsajFwYU9wOW4tSHJrd29FVm5wRGREZXJiQdIB0wFBVV95cUxPUWpRTUdXS2tnckVjQy1wcXJxRUxLdUdRM3RDTUV3a0Z4YWdsUjVmUm12MXAwTGo1UnZxcU9YQ0ZaejNHaVhpUG4zcUJMQnNWc2xocnpqSXNBR1U0U0NVOUVqd0tUTVloVENQMWo4RWJzVk1abnFybll5MWZScHdUREUxOGlNSHMxTXdGem40ZmtpLVE2TDZVMTRIZ0pqeFcycGlYRm5RWkUyaXdILWJyQkxDcUFYUXRjN0VpSk9Ndl9BRUVJczk0Q0dWLXp3b09XOTZN?oc=5"
-        },
-        {
-          "source": "Francês News",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdGlNNFNEV0gwUXBkWHNsZ1NBQjlTQ2ZHekR0RE9rQzM1X05QZ3JkbzlDdmxGaUlGLXdwbnNBcnBNWU9vWS0xRmFqSDU1dTNiVkpLaWdzZVI0bjJaOUxiaHU4WWtYbng4bmZOSC1Tc0w2ZXlGWnVzTGlMdG9Jczh0NGNQZ2s1dGJ5M05NZE9XcEsyTFVHUGhPY0J2dUF3VXlSc0IwU2d3dmp2S0VrZk9aZnZmV2ViQ2lpZWFocQ?oc=5"
-        },
-        {
-          "source": "Diario de Pernambuco",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeHFRMEVoejNwTUxNbFlrVFNTVkJhNXVXSkQ1RnFEN3I3N20tQjg4eFFpQ19QWEpYSnlnZ0JrTVhaOTN5WkJDNFRLQUlFMFB6QW52c2xnNUxqSUh5MWVqcC1HeEc4eGdRR0xDREx3OWUzd1hOWlFSeldtcC1CWVJ4bzYzaUZtZ21PTzFrN1RJbFdJdXRIQU1odWlMMGpQSzBzVWhYVDNzZmlHLVVZQnhwdDhSUGlRRExJUzNFenJocVNzakFrbnFFSlBibmQzNXVzZlFoaWtqNA?oc=5"
-        },
-        {
-          "source": "GP1",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQczQ2YUE2S1B1Zk5aRjdNNndCVVFNUUFnWVBGaUxQa0QtaGhjMnhld1Ixdlo0WU9EZGwxUENkNEVlT2JDYXN5a2ZuUGtZS21fZDh5U09UZ0NzVmJ1Sm1SUGJEOW5qamVSTEZIRmdicXdmZ1k1aWtiMmNRYWloTnEwWWdXMDExSktmLVoxVU1ZVFRXa0NXNWZsdHN4clloVzQyNXI0blZIS1NJb0NYVmwtZFNNSl83cUV4RW1jcHNxdFhDZmlfZWpoYWhZUVRGdU9SeEM5Um1Lem_SAd4BQVVfeXFMUF84eXd2Z0djQWtoQjhPOEZnVzFPdWlLVmRsT1ZTRnJWdEFOTUYtVWpMdDMxeEdJbFRlNERIWHRDYzlBWm9aWVBqTUhYaWJZODFtWG1CQ1dWUnBRbUxQTnpadU1VOEF6YnFhcTJuT1lJcjB1eUg3Q0pnUzZjcEVqdVlCVktrcUoyRXVVcVdzeUdGT3F0YU5WR3Q2MmtMenl4YUFJck1zdm9sUTV1Q0lGNGlsZldTSDR0ZXJHbE85cUZXNlM2a21zSm9QNkstenJFc0NFc1RidndNemZTYW9B?oc=5"
-        },
-        {
-          "source": "BPMoney",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFJSWjFKMXRYcFUxWVBvcTJOZ3dQSXlpTzd2WWR4MmJ4MkJ0TVJlVVZ0Tlc0VnF0QVFtRnh6Y1p5cENiak9MajdobXVCWk1vSl9OUjU1SjFrdWoxTmpxR0JTQW9kbkZ4czY5c19EbE02d3NnV3JqdWljZndfamtFNVpIQi1IeURoNFFkQm9KUmx2QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "competitor_group": "Nubank/NuInvest",
-      "matched_alias": "Nubank",
-      "title": "App do Nubank fica 'fora do ar' no iOS nesta sexta-feira 10 - Estadão",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkcyV29uM3JIRGNHa1Q5R0NIcTk3MzlLWm5ic0d3YTZXcHNFVDRwZXZhZVp4OTNXdkJZSllsS1ZBX2FqYlBVbVB3N1d6VWhpZ3FLeU1weEVQejlKU1RiX3h5ejc1d0t0RjR1MzhCMWNMcWVOc3d3VVliRWhSOXBoLW92OVlEQmdzWS10aVR2QTJRaTFoNnhYTW9TbURjUmxJVDdXQ1hrcXNWZ9IBrwFBVV95cUxNbm1lSEhBSlVGN2k1cnMycVZjRm1XYkcwQVJiNm5sTS1Qd2tsa0lhTGxvVnkxTVVtY1BLX3pwenJWN21kdEg2cmRJbnU0WlhBQ2MzUzdXeVIyM3BzanRTMWE2WHlKZk5WX1l1Y2tTZ0ljSjhaTlV3TTVGTnVZN0t6UnpwS1loZ19QY1RSSWVEeXZJdDI1WDZSSi1wbTJtWFUtS3dQakZBbUVTYkItS2Nn?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-09-09T23:15:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkcyV29uM3JIRGNHa1Q5R0NIcTk3MzlLWm5ic0d3YTZXcHNFVDRwZXZhZVp4OTNXdkJZSllsS1ZBX2FqYlBVbVB3N1d6VWhpZ3FLeU1weEVQejlKU1RiX3h5ejc1d0t0RjR1MzhCMWNMcWVOc3d3VVliRWhSOXBoLW92OVlEQmdzWS10aVR2QTJRaTFoNnhYTW9TbURjUmxJVDdXQ1hrcXNWZ9IBrwFBVV95cUxNbm1lSEhBSlVGN2k1cnMycVZjRm1XYkcwQVJiNm5sTS1Qd2tsa0lhTGxvVnkxTVVtY1BLX3pwenJWN21kdEg2cmRJbnU0WlhBQ2MzUzdXeVIyM3BzanRTMWE2WHlKZk5WX1l1Y2tTZ0ljSjhaTlV3TTVGTnVZN0t6UnpwS1loZ19QY1RSSWVEeXZJdDI1WDZSSi1wbTJtWFUtS3dQakZBbUVTYkItS2Nn?oc=5\" target=\"_blank\">App do Nubank fica 'fora do ar' no iOS nesta sexta-feira 10</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Estadão</font>",
-      "channel": "incident",
-      "source_indices": [
-        94
-      ],
-      "primary_index": 94,
-      "axes": [
-        "Tecnologia"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": true,
-      "trigger_reason": "INC",
-      "why_it_matters": "Indisponibilidade do app do Nubank no iOS atinge a experiência do cliente e, por extensão, o acesso à área de investimentos dentro do app. Incidente operacional atual com potencial de gerar pico de reclamações e migração temporária de usuários.",
-      "relevance": "alta",
-      "also_reported_by": []
-    },
-    {
-      "competitor_group": "BTG Pactual",
-      "matched_alias": "BTG Pactual",
-      "title": "BTG Pactual bate recorde com lucro de R$ 4,8 bilhões e ROE de 26,6% - A Revista",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTW0wTEZrYURxYkJGX3JrdW5HS0NMdG5Ub1JvalFqZThiZU5jcEh1N05JNHdwUXBUZWh5Y0dUWG0xSFkzVEhPMXR6NGQyTGtLdVdhX3FxSngzOC1sMXRTNnQtTXhOc2VZaWVnTldUbnVUTHNsaWN0ODJqLVJVQm82NUFWdmV3MkZyZ2R3YWh2eGxjYmhqY3YwYlFJTmVuR2Z1?oc=5",
-      "source": "A Revista",
-      "published_at": "2026-09-10T22:01:04+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNTW0wTEZrYURxYkJGX3JrdW5HS0NMdG5Ub1JvalFqZThiZU5jcEh1N05JNHdwUXBUZWh5Y0dUWG0xSFkzVEhPMXR6NGQyTGtLdVdhX3FxSngzOC1sMXRTNnQtTXhOc2VZaWVnTldUbnVUTHNsaWN0ODJqLVJVQm82NUFWdmV3MkZyZ2R3YWh2eGxjYmhqY3YwYlFJTmVuR2Z1?oc=5\" target=\"_blank\">BTG Pactual bate recorde com lucro de R$ 4,8 bilhões e ROE de 26,6%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">A Revista</font>",
-      "source_indices": [
-        58
-      ],
-      "primary_index": 58,
-      "axes": [
-        "Risco/Regulação"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": false,
-      "trigger_reason": null,
-      "why_it_matters": "Resultado recorde do BTG é fato corporativo relevante como contexto estratégico, mas não toca o cliente investidor pessoa física nem o negócio de corretagem.",
-      "relevance": "média",
-      "also_reported_by": []
-    },
-    {
-      "competitor_group": "Nubank/NuInvest",
-      "matched_alias": "Nubank",
-      "title": "Nubank inicia operação nos EUA e anuncia conta global, em consolidação da expansão internacional - Folha de S.Paulo",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRVI1MThrRjQ0UzZLdVk5Vm8tSXZvNnhGYUo0MnlBS0E3SllQelhEYjZpd1pYTjUtc1ZFTGwwbjc5TEJTZnVRdjZTU1lZc2kzUjc4dDhZb2JvNkVxU0lXYUpadktwTWx0U1hsaDZ6TjRqYWt6TkVOX2VzU3dYTkk4NkdTVDZlc25tajdkNjFndE13dG9oeEF3Q1lBVllJOUVhYkZfTTUwT1lCVU9iQWFEUnk0bnNHVGl0elJ3c2VnWHpqcmlTTFU3dTRuTkpUZw?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-09-10T16:02:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQRVI1MThrRjQ0UzZLdVk5Vm8tSXZvNnhGYUo0MnlBS0E3SllQelhEYjZpd1pYTjUtc1ZFTGwwbjc5TEJTZnVRdjZTU1lZc2kzUjc4dDhZb2JvNkVxU0lXYUpadktwTWx0U1hsaDZ6TjRqYWt6TkVOX2VzU3dYTkk4NkdTVDZlc25tajdkNjFndE13dG9oeEF3Q1lBVllJOUVhYkZfTTUwT1lCVU9iQWFEUnk0bnNHVGl0elJ3c2VnWHpqcmlTTFU3dTRuTkpUZw?oc=5\" target=\"_blank\">Nubank inicia operação nos EUA e anuncia conta global, em consolidação da expansão internacional</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Folha de S.Paulo</font>",
-      "source_indices": [
-        78,
-        79,
-        82
-      ],
-      "primary_index": 78,
-      "axes": [
-        "Produtos Novos"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": false,
-      "trigger_reason": null,
-      "why_it_matters": "Expansão internacional do Nubank com conta global e cartão nos EUA é fato corporativo de grande porte, mas fora do escopo de investimentos no app — contexto estratégico, não sinal de campo para a corretora.",
-      "relevance": "média",
-      "also_reported_by": [
-        {
-          "source": "Investidor10",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNFRHSk1heVB0akJTaGU1bzM1LW45a01lY3NJTnB6N043aVBCZGZjQ0ZESFZvdjRTR3c4N1NwTkNoOEltbjhVV2ZnSWRCZGs4YzBIMW5Mblp3dDF6U3FSNnJHRThNQ0xTbDgxS3YtNmk4dnhFbWpOYm04NHR1aGp1czlXZmVUTXdQZ250dERvWFNaZUNObUlNaUVvdzc5bE1VU0paZ1kxY2ZKelpXYzBVdlFzZ3hscFIx0gG4AUFVX3lxTE00VEdKTWF5UHRqQlNoZTVvMzUtbjlrTWVjc0lOcHo3TjdpUEJkZmNDRkRIVm92NFNHdzg3U3BOQ2g4SW1uOFVXZmdJZEJkazhjMEgxbkxuWnd0MXpTcVI2ckdFOE1DTFNsODFLdi02aTh2eEVtak5ibTg0dHVoanVzOVdmZVRNd1BnbnR0RG9YU1plQ05tSU1pRW93NzlsTVVTSlpnWTFjZkp6WldjMFV2UXNneGxwUjE?oc=5"
-        },
-        {
-          "source": "Acionista.com.br",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFVPUWcwaFM0WXo5WWM4cEtJYnpsYjRIdjhnZmtta19vcUxnemRZazhpYzVMWk4tTmpDeERmaENmRHhPTVhabkgyamlPUzd6UFdaVXJGd0RKUUNteV9TZVlhSlc3M2pkdko2b1lGdkpsWVNVUGVNYW1PUERBS0dHZmk5cWpzQzJzTGgwRXNkdUg3ajJtb1FkWklQV2ZhMGlnUE5STw?oc=5"
-        }
-      ]
-    },
-    {
-      "competitor_group": "XP/Clear/Rico",
-      "matched_alias": "XP Investimentos",
-      "title": "ETFs ganham espaço no Brasil e têm “aposta gigantesca”, diz CEO da XP Asset - infomoney.com.br",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVHhOWUxJdk5vX2cybmd3ZE9KZkZaNDhmUGFSRzlwc1VxWDJKOHlnZ2lSUDJfS1YzRGlZclctby03UE1CaXN0NGlXZmZUbDhEMG0tbkVITWxjXzlMaG5oNllNXzh3WFVRWVlfRTJJZUdTbFZGdW9xVjZVUzNWYXloWDZNTldweFhQYUU2a3NCVkxrLU85WmFQVGxkbXA0VGVUTDA3Rnh3RWdMUHJCQlltRtIBtgFBVV95cUxNeEpGT3pUUnFyTkhHWWZWQkFIWlRTa19JUmFWX3EzM2QwdFg1SzhoTWpXOVQxa1JQZE16Q3NrUUJjMm1IQXZCV1lHWTVwcWpPd0sxaHl1R3NxRDc0WkV1WDZBTDJ0QkRiM3hzb0FTMUJ6OU1QZ1BPSHJaM0thMURzVW1GWTJQREtITzlQQW1pcndkVzlMbG9WS2Y0M3NxYzJDdzUxaDlHaXZ3dGROeTEtTGZUY3VtZw?oc=5",
-      "source": "infomoney.com.br",
-      "published_at": "2026-09-09T22:54:27+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQVHhOWUxJdk5vX2cybmd3ZE9KZkZaNDhmUGFSRzlwc1VxWDJKOHlnZ2lSUDJfS1YzRGlZclctby03UE1CaXN0NGlXZmZUbDhEMG0tbkVITWxjXzlMaG5oNllNXzh3WFVRWVlfRTJJZUdTbFZGdW9xVjZVUzNWYXloWDZNTldweFhQYUU2a3NCVkxrLU85WmFQVGxkbXA0VGVUTDA3Rnh3RWdMUHJCQlltRtIBtgFBVV95cUxNeEpGT3pUUnFyTkhHWWZWQkFIWlRTa19JUmFWX3EzM2QwdFg1SzhoTWpXOVQxa1JQZE16Q3NrUUJjMm1IQXZCV1lHWTVwcWpPd0sxaHl1R3NxRDc0WkV1WDZBTDJ0QkRiM3hzb0FTMUJ6OU1QZ1BPSHJaM0thMURzVW1GWTJQREtITzlQQW1pcndkVzlMbG9WS2Y0M3NxYzJDdzUxaDlHaXZ3dGROeTEtTGZUY3VtZw?oc=5\" target=\"_blank\">ETFs ganham espaço no Brasil e têm “aposta gigantesca”, diz CEO da XP Asset</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">infomoney.com.br</font>",
-      "source_indices": [
-        4,
-        7
-      ],
-      "primary_index": 4,
-      "axes": [
-        "Produtos Novos"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": false,
-      "trigger_reason": null,
-      "why_it_matters": "Sinaliza que a XP Asset está priorizando ETFs e expansão global, o que pode pressionar concorrentes a acelerar lançamentos de produtos indexados e a disputa por fluxo de varejo.",
-      "relevance": "média",
-      "also_reported_by": [
-        {
-          "source": "SpaceMoney",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVXZGZEZsZnNfUjVybl9VTUVUU3lRRmtVNEg5Wl9Lb29MdVppVUszX2FSLXFwdTBTTTBweUM0VjJRbHNkNmpwSlJlMGM5R2UwQ3l3MW1jeExLOXotUG9lbnhSNnliTkpCZU5CUUFHWVNUT2RUYi1qZTZReFhpUWpTTi15ZWRFZw?oc=5"
-        }
-      ]
-    },
     {
       "competitor_group": "BTG Pactual",
       "matched_alias": "BTG Pactual",
@@ -4945,6 +4776,128 @@
         {
           "source": "Bloomberg Línea Brasil",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWdHRXZOXzVlY1BJMVMyYlMzbE1wM1JxLVRnTnI0cDNjRlc3X3pkb2NqNURORDBvZ0ZNOXFrai04SmZrdmdIeUltNzBMbGNjNDgzck5mdWpiVU5EMndKTjNIckhLaUxQaWxIVGRVeFV3aHpyNy1kRVNTUFZoMENiR0l0NGIwZkI4OVhvbFpDb3hpZ1piNzByRjdSUFZHc0pJaFNKQ0pZanc5cnJob3VJNjZUOTVXRnF0VUpFQ2c1WjROaTBWQWfSAdoBQVVfeXFMTU95ejR4RHpGTGRadVlfSmhiQUl6dnhkR09OS3lmTXA5Y3ZWcFBoNkF3ckhTNGRhQWphNXNFV1FvQ0tMcnZ2NVZpTG9CeWcwZkFjc2xzRHJDWW51MDZsV21NZnBad0Y3Nk12eklQODFLQTZ2R01COXpac0hIR1B6TmNWX0FROEljYkhWNmJQV2pQTTJqSFdlOGg1SzJrNjU0d3FaVU8xWkZfM2ZCNHRueFM3SEVHWE1FVWRnR2s5UktSR2FQR3I5OG9oUU5qeVRXcG5xMnpJTU1ybWc?oc=5"
+        }
+      ]
+    },
+    {
+      "competitor_group": "Nubank/NuInvest",
+      "matched_alias": "Nubank",
+      "title": "Nubank coloca US$ 2 bilhões na mesa para recomprar ações e dispara em Wall Street - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTG9MVDdJTEJmWTFLRnBveWpNWWN0d2dZRWZPdG5PZEN5bzdnM3ZRR0JSR2ZiNHpYZGJVbnp4Z3lUa0FSREtuMk9fRVo3ZVlvbGZZUnlodW5OR1l0V2tyOEJFLU4wUkpXYmQzTjNCLTd6NXVzTmYyWDBxVGQ2QnlmVVBKS0ZFRjY4dVF2WGFqNk40Y0ZKRUFwVlFVcE1HM3ZSclBQbjY5VnFFRE5hVzdmLU5pYjVIN2pxdXE2OUdXNllwel93cnV3XzlfTmxBcGM1SEJwOER30gHbAUFVX3lxTFBUUW1GS1NnSFAxZzNDWDlSNzZSdDI3cElkQmk1aE5FR0FpamxjVXFPUUF4ay16MzdsOGdqYUNkN1ExckNPU2hjQXFPX3VRZE5BZFdIRlh2ZXpkRXBDQWs3OUFzak1wSDV1dGlDZld1ZFF5VUpvcUFmZGdEZXdJVF9wRHB2RlhIR21sUVlFeDBBSHVycndaV0wzRXNvek9EZ2dzTW5ZcFkzTlloM1hHWmxIbjVFYUdxZ1Y5OW1ZSEx5T1dQMXpLS0p5em9uOWpzb244SDhtUTNkZmZnYw?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-09T22:05:34+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTG9MVDdJTEJmWTFLRnBveWpNWWN0d2dZRWZPdG5PZEN5bzdnM3ZRR0JSR2ZiNHpYZGJVbnp4Z3lUa0FSREtuMk9fRVo3ZVlvbGZZUnlodW5OR1l0V2tyOEJFLU4wUkpXYmQzTjNCLTd6NXVzTmYyWDBxVGQ2QnlmVVBKS0ZFRjY4dVF2WGFqNk40Y0ZKRUFwVlFVcE1HM3ZSclBQbjY5VnFFRE5hVzdmLU5pYjVIN2pxdXE2OUdXNllwel93cnV3XzlfTmxBcGM1SEJwOER30gHbAUFVX3lxTFBUUW1GS1NnSFAxZzNDWDlSNzZSdDI3cElkQmk1aE5FR0FpamxjVXFPUUF4ay16MzdsOGdqYUNkN1ExckNPU2hjQXFPX3VRZE5BZFdIRlh2ZXpkRXBDQWs3OUFzak1wSDV1dGlDZld1ZFF5VUpvcUFmZGdEZXdJVF9wRHB2RlhIR21sUVlFeDBBSHVycndaV0wzRXNvek9EZ2dzTW5ZcFkzTlloM1hHWmxIbjVFYUdxZ1Y5OW1ZSEx5T1dQMXpLS0p5em9uOWpzb244SDhtUTNkZmZnYw?oc=5\" target=\"_blank\">Nubank coloca US$ 2 bilhões na mesa para recomprar ações e dispara em Wall Street</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Estadão</font>",
+      "source_indices": [
+        82,
+        83,
+        84,
+        87,
+        88,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        98,
+        99,
+        100
+      ],
+      "primary_index": 84,
+      "axes": [
+        "RV/Trading"
+      ],
+      "confirmation": "confirmado",
+      "daily_trigger": false,
+      "trigger_reason": null,
+      "why_it_matters": "Recompra de ações e metas de lucro do Nubank são fatos corporativos que não tocam o cliente investidor da área de investimentos do app.",
+      "relevance": "média",
+      "also_reported_by": [
+        {
+          "source": "Investidor10",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORjd0bUt5aVBCUm9hbFBhaS13WEpmNlQwQWZYZ3VMNXFlSk9QbDRDclZkcERJcXlsSGVJWDZwYkxvRTE2OVB0RzZwSWpFV0w1b1dleEZIXy1VLUs2TmQxUDkwUnpQTnluRW1HbVZ1SnJxdTdhMXBmMkpKbGVUdDduWTZ2aUpZTm1Qd0xIc0U2dGlHX2NUY1pYT25xNXB6YXB2UGx3Mmk0ZHh3ajN0aldabUoyUllEWGo0b205QmJ0Z1d4d9IBwgFBVV95cUxORjd0bUt5aVBCUm9hbFBhaS13WEpmNlQwQWZYZ3VMNXFlSk9QbDRDclZkcERJcXlsSGVJWDZwYkxvRTE2OVB0RzZwSWpFV0w1b1dleEZIXy1VLUs2TmQxUDkwUnpQTnluRW1HbVZ1SnJxdTdhMXBmMkpKbGVUdDduWTZ2aUpZTm1Qd0xIc0U2dGlHX2NUY1pYT25xNXB6YXB2UGx3Mmk0ZHh3ajN0aldabUoyUllEWGo0b205QmJ0Z1d4dw?oc=5"
+        },
+        {
+          "source": "Suno - Investimentos Inteligentes",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPOHJFZ0U1WEhxNklsT1NEanZfcF9MMEFDMHVzTlFxWll1QmVuVFJkb3pqcDdobVZtS0sycXgwVU1zR28za2loaDVySnB1RXdZb0JsQ0xmMm1tRk41MUhQZ1FMX3FDTnVMclVEMXg3UGZRLXRiOVVtcdIBfkFVX3lxTE12QXQ2bWtoYU9UZm5wMEx4eU5TaGxDTkdNTDFjYkdRRlQ5b1ZrdFJXcEdraG52Vjg1LXlhNlJlSzJjTHJXTjZBUE5Bb1dMeXlSM0lnUW1keEdwcXpCbEhWY0pQOEx1VkVVTUYyalVfUjZQSTVVNkxpSEVRMThOQQ?oc=5"
+        },
+        {
+          "source": "Revista Oeste",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVmVtTVZlZjJqNGEwOWRkeVFua21BeVM1R0l0SFlVb1lLQXE2dExyTjRBODNua28zd2Vza1JJNW52cVhlRXR6c2JlYi1WMGVrZ0tVZ01FOFJybkZaRHJQVkNUQkZPRE1McEdYaFZqY2ZIdF9JLW1pXzBvaURMV3pheGV2ZmlzQnZQRGlfVmN1bEVHbV9VcnZndU1HX1p4UllrR1RselNB?oc=5"
+        },
+        {
+          "source": "Money Times",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ0kwNm5nVHlQcVZ3YnNnUl9aUFRnWmtGbWlOVHI5OEdxeDBBa3B4dTV2SjNNb1VrakFjT1g4ck16eUVpaEw1V2N2aGZlUWRQcktqVm8wMkZYUDJWSVR3alpUZzBBTGxKVEoxb01uekh1UkVHWlRSMzhyZ2t4Wm1DaGJvd0wtNUtZeF9hcUQ4Z1JkUktHaGVUd0dtbkJUX25rdm56S0doWjRSRk5pMkhiZE8tbnVyalBEZGQ4b3BIU1VER3p5Q1VR?oc=5"
+        },
+        {
+          "source": "Repórter Maceió",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZWlzSS03YzY2Q2prOUhZTzR0R3RBY0RfU1VwUU9qQm14NHEyT2ttTjhFdVBmNXFYNmxJb3B3MjhkdmVSbkVtcHZ6cUNPcHh6MXdheEwwTlJNM3VTVFNobXJHMUMzWDJSckh3TkxyZ3BlNG0yREt1Njc4aHRFVmRtWk5aaXlGcExvb3V1VWg4ODhhN1p5U3d0OVRnOXlrM2lzSkR6VkNCVVJoRHQ1X0NkZEFnWE5qOGVKRTdPV0xveUFUOWdMZTJzbzRDSVF3ZkdfQ1FObVhJSjJ2UUFZTV90cmNlNzFHUzBYdEkxWQ?oc=5"
+        },
+        {
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3aE1aaVdSOGhUNENmTm1nV3hncEw3TThLbWE2d09GYVItR3l0R2ZlWVhERXVsclNuX2FzTEZiQkJfY0RhSFRSRU4xYzBJdkYyXzJMLUN0M29xWUhTcHZzNEJCeVpxQ3pKSVMyV2tZYjVtdm5HTkpN?oc=5"
+        },
+        {
+          "source": "Let's Money",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02bmk1NTh1MlktY3JRbnlqWXVwTk9uMDZGeTd5NE1Fd3ktcHNiZ1VjWldYU2ZCeGs1ZjVtV2FhS3pMUDJiQWkwdDlKdlR2Tmg2aVpGc25CYjVET3pLdXJkZnJLa04wQ3JwQ3lZYnNjT1RvZE9CZmJKTDg3TQ?oc=5"
+        },
+        {
+          "source": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWlh2VFhpdjdWeHVRQ1dtODFXaWwweVBuZ3MzTGhOcXoxZ3ZPSDJlWTJBc1FfU0huemRJTEhxYWV6blFmbkJvR2JEMmltTEdtM2d4cV9RTG1wM2dKeGNUSmRFT09Ic19JdG1saDM2OUMzVkk5REJvVTZ6UmpQd3MwZTlVRUhad1JMbHdJWTdERzhLQXllOF9Fajhhdzdpd0U0dUo4TjNHSXpTWWI3RG9Ta2xyWW8xMlRGbnNDeHdPZ1Uway1hd29QcTFqN3lqbnFveWNMN0t3NE85VmJ0blhrQg?oc=5"
+        },
+        {
+          "source": "Seu Dinheiro",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLXBkWkFuMkZ0RjNjY2tWSnhXLVJuQklkRUlqakNWREVaTGt4U08zUU1EUjZVdTFhell0bXZkZmJLMHRIOV95R1V4WXREM2JtX29Pb1l1eUN2T1FZc3I4VzhkdHJWZlNLNzUxWUxvRmNZNVpIUEtGT3Z5U201OFdReHlvOGpWREFiYXBKV21YRWlSX2pmbmNmN2Ntc0c4NUxsaFpmU2VrMW8ya1FtejExSDVqTGJxUjdDa19KaUNjMWRpNFVoVjdRTnJxamVKREtw?oc=5"
+        },
+        {
+          "source": "Visno Invest",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSUhJVWZUZXBiTmJ2SjR2M2pQZzBqTkhSZ1VsTnJ0VjVhczQtMUhvUnZQTUN0WDhpZDd4emRpaUxXZGlmeUI4VTlsUXVHV2FvM0lNQWFhVWhTdVEwX3lPS25qVFRfMUJpYjg0YXBFeTRidkViMW82czVkekNaSXdNRlYxNUhhdXhUMEdpdlhhclE?oc=5"
+        },
+        {
+          "source": "Money Times",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjBRT2FfQjBLRE1fX2hEQnJpREZ0Q1IzYV9zd0RZR2MyRWtQYUQ1XzdlQ0hnNEhrZDA5NWd2Q2tRVWo4ZUFrRTZrc0U1YXFpTTZEY0hTQW5QSkdUYnc5ZWQ5U05VOTIyOG13b2dJbGJvcFlrTFJpRWZWdE1uUWlwaWFFUkp5bUtjd2ZoUzVJeVlwNFg0UzdfeVl4d2ZzOThxby1HS3hDdjVkN0pZNjllc1ZGQUZOVTlmRFFDbWM1Nkk3Y1AydGN0b3FyYw?oc=5"
+        },
+        {
+          "source": "Repórter Maceió",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPOGRGS01Hcmt6SjBMNnI0aVdCZDljcDBaYnFsMDF4aDRYMlg3MmYzWkxfaEdiUUVpUnhYcGRVdjRVa1pGVnM0Z2pDdGhrZzBpMGxaSFFYLVZNdW1Xb1hqdWJmYmlNbnFGMDMxME10RHdqT3EwN0Etd3l1blNMaHgzZ0VWeGhMM2hZbzN2TjF4RVF2d3h2WERBNFlJaUpDLTFBRWdIRzRnZHJ5dWM0c1Zpb3M4Q291MVZXR1ZNWVBsb29UNklhd1FxbzRDR0txbHJQdUNpUkpXWlVnWlJ6NTRHUUtVVHNEV3lIenpleUNPVGJVZzdYcXhR?oc=5"
+        },
+        {
+          "source": "Seu Dinheiro",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZDhZYUdIWDl1NldJcmh2VFNza0RZX2hOR3RTczkwUFh1VkRLNk5yRlpoWF9wTXAyTmFuOHdVMFRlcDQzcm9rdG5qS3k2azZBSTd1ak5YaVQ1akxWWXNNOGdoV29YWGhLM29sWHVwUS1wY2JXb2luVzFaU1BuQlNKZlpZSUZTZ016N2EyNVdPc3BpWVhRTlNvTnZraWdRNGJGMEMxM1MxeUhVeUxOTmhkbVVEaG1JRnNBREYwMWpKaUluVzdGRVZaaEw0UHVwZGJhYmstX2xSNzNCVTFOcTVyTEF3?oc=5"
+        },
+        {
+          "source": "Times Brasil | CNBC",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU0FMd1hFc1ZEeUNNVDg2aFFQMm1wTlBEaWk2Zkh4TVRMTko0N1dkZC1WWlVubTdZQUZsR19QUnIyVVlsVm1Na2h3a0NWRmRZNG1rLVdsQ05lNG9qSWZlVlc4cjZvLWg0STNxTUJsQksyRTFtb1JsT05LWm5iNWdZX0NTWHRvNXEzUGdMZk85Qlo0aHVoQVJiVU1BZFRrbjcxZnZvczlhTW12enpfZDRYTk1UUmNfbGRrVGRCOTNNZU9kdw?oc=5"
+        }
+      ]
+    },
+    {
+      "competitor_group": "Nubank/NuInvest",
+      "matched_alias": "Nubank",
+      "title": "Nubank planeja oferecer ações e ETFs tokenizados em conta global - Exame",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd0hOZWk0X2ZmdmpzUXE2Tk1FZUV2VlUtMjhZMXBiaEZEYjFZY3kycUY3SEFGRU82VTRrc0U2bE9VdlNvVXp2SzRqSGp4bXU2ckwzRUVIaEJJbUdrelFvOXBHSy12bUwzUmxYU3d2d3djdi1jLW41VTU4OFlGRVRyeGx1SEpoMHRrN05BRkU1WWNFYnpCazhlWkJHdi1KN0tL?oc=5",
+      "source": "Exame",
+      "published_at": "2026-12-09T22:02:08+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPd0hOZWk0X2ZmdmpzUXE2Tk1FZUV2VlUtMjhZMXBiaEZEYjFZY3kycUY3SEFGRU82VTRrc0U2bE9VdlNvVXp2SzRqSGp4bXU2ckwzRUVIaEJJbUdrelFvOXBHSy12bUwzUmxYU3d2d3djdi1jLW41VTU4OFlGRVRyeGx1SEpoMHRrN05BRkU1WWNFYnpCazhlWkJHdi1KN0tL?oc=5\" target=\"_blank\">Nubank planeja oferecer ações e ETFs tokenizados em conta global</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Exame</font>",
+      "source_indices": [
+        86,
+        89
+      ],
+      "primary_index": 86,
+      "axes": [
+        "Produtos Novos",
+        "RV/Trading"
+      ],
+      "confirmation": "confirmado",
+      "daily_trigger": true,
+      "trigger_reason": "LANC",
+      "why_it_matters": "Nubank planeja oferecer ações e ETFs tokenizados na conta global, ampliando a oferta de renda variável no app — movimento competitivo direto para plataformas de investimento de varejo.",
+      "relevance": "alta",
+      "also_reported_by": [
+        {
+          "source": "BitNotícias",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOampUWUxMTHdCMDlaR0JKVE03dTJkZFRKNG5yeFVsQ0NuSEtTb0E2cXdCUVllRXNwNENqcUtsR0dLU1YxSDNqZnJRQUZPWmx1QTBIOUlxZ0g2WnF5blVta1l5T055S2lSbmJxTmFKUklHVmxRcjNHc0o1UlRpQnprOGtoTWU?oc=5"
         }
       ]
     }
