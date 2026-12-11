@@ -1,122 +1,6 @@
 {
-  "generated_at": "2026-12-10T00:24:00.547287+00:00",
+  "generated_at": "2026-12-11T02:56:09.269437+00:00",
   "items": [
-    {
-      "competitor_group": "BTG Pactual",
-      "matched_alias": "BTG Pactual",
-      "title": "BTG Pay: BTG inicia operação de plataforma de pagamentos para empresas com cartão B2B e maquininha - Exame",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdTdBbEI0bGtyYnhvdFQzZXV1R1BPN3AzNFliSjhuY2VKVnBhVjFKbzM5U0xxZkIxbnp4SDNJcmlHY3JyMEt0d3EyNUwta3dJbHd3Y1h1eWlFRUtwakswMGlKQXNMQmhnTEY4TUJkanVBRzdaUVhMYU0tRmhmVFhwcGJ2QW1fOWlHdXRZTHJSZ3N6THBmS2FJdklOMzlsMDJhb0syblp6VzVvVGpKd2NEaWkwcjhScWxRbnJYVlJtc1hEVWc?oc=5",
-      "source": "Exame",
-      "published_at": "2026-09-11T16:42:44+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdTdBbEI0bGtyYnhvdFQzZXV1R1BPN3AzNFliSjhuY2VKVnBhVjFKbzM5U0xxZkIxbnp4SDNJcmlHY3JyMEt0d3EyNUwta3dJbHd3Y1h1eWlFRUtwakswMGlKQXNMQmhnTEY4TUJkanVBRzdaUVhMYU0tRmhmVFhwcGJ2QW1fOWlHdXRZTHJSZ3N6THBmS2FJdklOMzlsMDJhb0syblp6VzVvVGpKd2NEaWkwcjhScWxRbnJYVlJtc1hEVWc?oc=5\" target=\"_blank\">BTG Pay: BTG inicia operação de plataforma de pagamentos para empresas com cartão B2B e maquininha</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Exame</font>",
-      "source_indices": [
-        36,
-        37,
-        39,
-        42,
-        44,
-        45,
-        46,
-        47,
-        49,
-        51,
-        53,
-        56,
-        61,
-        62
-      ],
-      "primary_index": 56,
-      "axes": [
-        "Produtos Novos"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": true,
-      "trigger_reason": "LANC",
-      "why_it_matters": "O BTG entra em adquirência e cartão B2B com bandeira própria, ampliando sua plataforma para empresas e criando uma nova frente de relacionamento que pode capturar fluxo de PMEs também no investimento.",
-      "relevance": "alta",
-      "also_reported_by": [
-        {
-          "source": "Pequenas Empresas & Grandes Negócios",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdURjNElGdXlMNjlJc0YyMVZCSUZ1XzNzZlFZNXZIY0ZwelllN2ZTcE1NQjdGZ2FtQmRTMGpPa25ScV9TVllnZkN0emc4WVB6RTFzMDgxa09PSUtjM3pleVYxcEVHVFg0eUNPdFM2NThHTDRScTJvN0NRWmFxVHJUUWR3cFhZLVk0WjRMVUJYX3ZJa2ZlVHBWVmpnd1NTNnRxSjRPdEVCbUJfNUo5aFlUbGUtekZWNTIySFZKcXp1ZVdpaDk3RkZrMTFvNE1RS1RNWHZHRFB4M0jSAecBQVVfeXFMT1gzbUh5SldHQjFKeFVlc19zaG9WNm0wVlhLLXJ6QTJscy0wQlFxQVpDTlNFWUtRWjZIT0JzeUNkQnNJdG9nMlkxSmJGdkdPN0dBTEtJWTZ0MWIyTVN6TmR3VVZRZFVGRlhDX1FwWXh1SlRWMUdheEhHNVYzMXR2ZEVqUHNjeng1bHRvTzY3SUdWTTNZcXdjX1g4U2VUUVl5VWpnNlA1R1lidHd6cEFtbWxfQl9xZGtzUzZlV0ZGQUpRMnFUWm9YeWNhSWRhNk9rckVVNkI4a1JTVVA0U3dZY2p2TEtiUld3?oc=5"
-        },
-        {
-          "source": "UOL Economia",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSUdEWWlybm5LU3JpYVpJVDhaZXZEYVdDcXBPVmdnN1BkUWtac3hDVnpvellNMHc4bGwyRnRQWkpNUFJLY2lIWGtHVThiYzJQaTUtc2Y5dWRoa1B3TGJFX3JNRmJGUmZnZTlJelhQZ214M0c5UWNxZTlsanVPeWppbFlTelIxSDg0ck05dVpsd1dLOFI1eGhJaENmZDhRV2lVUnYwak1JcFdjUU1QdzVRNjZ4TnE2QmdHeEVDdUh4TzN4eUh2eUx0TThn?oc=5"
-        },
-        {
-          "source": "NeoFeed",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOamFXdl9iSTFKUGUzQWdjeXoyNnhCUVkyVHF3cUF2V2xKdDZzdnRLcDljX1RVOHNpYmV3R0t5MlRWcHU4T184WjVvMGdJOTlqZU1GSk1YVTVwMWZ5SFBsbTliVWNvcXduU2VzUE9DcE9ZZDJsT2NZMnYyWWJwTWRCOWVVckdEREN2Y2FvSGVLYmVTN3lXQjBTVDJhM0xwUVRTUHh0cjE4dkpJNEhXNmRxUjREbnJiT1A5X3E4?oc=5"
-        },
-        {
-          "source": "Terra",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQk5qaXZvMUZ0NVJjb19IcWo3TlRFZmxrMjd1SEsxTklJSDAxWlk5bFdHSFV0WWlLZkFyYXNXNkMzMEx3MXE3cy0ySTNHZk1TckU4NXNMU1RVblZiR2lhZFhJVkJCVUhWdndlTUU5UjJuQnpDYUwxZnRSLTU5ZmNHVnVSbUYxekEtcUNUN2xIQ3BaRHpVOXVNTV9GaG9jeEZmdUFhcTItTWlCc2ZVWGFFSTd1UWZXSkNOZnRoTGhZZDhESEtCWGFGdl82dWJneE5DY3M4Wmc0RUwxRUliLU1DNHRJRlpoTEZtdHh6Z1VWQUhVNHo3a1VzRUhGNTE?oc=5"
-        },
-        {
-          "source": "Estadão",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaktZblhZWFJrSWVjU0doaTNGbTViaVB5RmE1Q0RJMDZpbjdZME9WZHhEc0EwLUpIWk9ZQy1GaFhhcURtNDdIVFpPT05ZazF0LUJNZlNFdmFYMm9zTW84OGI5d204ZVZtUFBEaUc0eFlQY09PU21EX05zSkxaV0dpM3Z0VkUtdXZkQXBqTVRucDhqajRPMDlhWUxtWEk0bUFZT2JiT3VtdXZEcnNkQS05czE1NGRCMzNNdERyZ1F2cHVhWE4zalVzbEZGSS1SZDjSAdQBQVVfeXFMTzFvOC01NVJPMDRGdmRMUDFVa0I4dVBVdXBIUUw0OGhvMFRfSS1NTkFUMTk1RGlZbm9Eb1ZaWHo3UXdMbEE4a01UQ0Uta3lPUGpuTl9pVm5iRm9HNFdlYTNhZk0wX2lNWms4LTZVcFRzamVGa1EzSjVZZjBfd2t4TzBES3lqWG9lZ18xMzlZLW14MXdVVWNpQzg3UFdkbFEtOVBRbXl2WmNneG8ybm1WeHFmRnBjWTRGbjRRdFBHX1NUc1JCclV3a0FPV3NTTlo0ajk4Mlk?oc=5"
-        },
-        {
-          "source": "startups.com.br",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzdfeGc3TXo4UUJKdG52MHBFdWdzWC05LXhiVmFVc29vZ0VPck1WR3U0MC1ENlptUk9iTmZOenlmNmhJZEw1NHo5ejVkU0FXMXdHQURCOXppS0kxT1dPc0tqQnRRUUJfYldSekN4VGV4azFzb2ttenNQVFNWV1NOeUhQal9iQXVuNFlMelhhaU5rOW1KakpjSndmNXRGNVhKTG83RzJWSVRRZWlUUElWbndn?oc=5"
-        },
-        {
-          "source": "moneytimes.com.br",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOalBpcjZyQTBkZ0hFYmhCWGJGN1lKdUJ1VU1LUG5aUk1TOURFMDBLRzhHU3pIREpWaWtfQ1g0OTNRTmVZNktiazZCMnlpa05nZWE1OTBRVGhpOUNHa1RZMmh4X3BKVDNPMkRiTmtnM3VYbUFtOFkzaVFxRGlZVG1EeDlaMHFIZXBXdHdDQldBeDVXZk9wS2RKejgyb0U1OEpQZTdiamNyUEVYWjJIckVsMC1lb3JQalg0UEcyZTBCYzM?oc=5"
-        },
-        {
-          "source": "brasilturis.com.br",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZnRDSWxrdUlYNVBRRENsLUpsdEFENTg1SUZ4dko2VldaTEt5LXZLQThEaHJjQkhLcS1JVlNNXzkyRll6dktnMWF2c3NRcGVGVTZnR2lQYnJISEJTMDVTc3J4M3k4VzBoaGNadllTQzQ2bmgyTzk0b2UzQW0wN1NpdmxieXlxOVpUUE96NTVZM1dNRnJFeEE?oc=5"
-        },
-        {
-          "source": "VEJA",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFdnLXIyRnJfZURtSXd4UVJrSmxIaHBEclN1WXk2Q2Q0Y3V5bmJmR0lCckpSNmFFWGRlSDYwV0pSWTNfb2tmNVc4TGlkNmVSVUZmMzJGYmhKQjdZQUxkdE15SGJIN3NTV1dSVFNDTjNFdHZaU1ZTVE83YWlmSlQ5QmhMYW5jN19rRVRjWVQwWWFUbVhDNUI0WGF2d3RuTzRuU0xfak5FdlVtQQ?oc=5"
-        },
-        {
-          "source": "Kinvo",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjhoNGQ4MGVkNGF2OTZlVjJIWkJXaGRVWDFlXzZxNXdKU3haNHA1Q3NWQmp6RUJIREtJNjBlM0NsS1NwS2hhcUNTazRhSXZtazNoMkJJNzN3Sk1GU0hVYWRHVFpram53Q0JYODBDVVdMSkQxMUdndHVSOEdCdFBUdUZXX2I2empMVUxrZmxXekZYaDZpdnc3TlNWLVd5Sl9CblJrekRtdUVNZDE1bkFRMlQwMGxaYlE?oc=5"
-        },
-        {
-          "source": "Seu Dinheiro",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRm1qTER5Sm5qb0ptWXRuOGZHMTBlaVMyUDV4OS1qZV83RnVyMFVDejV4ZHB4ZnhfbVJCeXpRT0hIV2EybW9idzNLVWstcTZ2ZHlvUmQzekxrSFFDT01RYVNoZ0tRdENiZWZTSlprMG5pdHVSTUJjVTVrcGFjVjh5UFlnMDRTR2VuZjh0czlMN2gyTDBkVzhZU0NvNi1scktPbllIc1R3cl9qUXRodzBaOVYyV0VNU0hqOFVFNHhSUUlPdTBNTG1QTlNES25Va2RCejM0RHM3OEg4VkFx?oc=5"
-        },
-        {
-          "source": "Economic News Brasil",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02N1YtSW5ycENydm5pclBzR3NOSzNBOGFWQjFkZGNycFlqWmp5UjVKNTh5Z1hxcmVRdk00NW9EYVJjNEEzY19JclMxTUIxZlAtNkRjNmQ0aWpFeFpTRU5keVdCUTZDTklSSWQ1c29XMGk?oc=5"
-        },
-        {
-          "source": "ND Mais",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ0d5VU00R1ZuSnZsTGxzSGhLUFducVBpVUtlU0pjS1NmWU5Md3d2WXdjeGk5M0pNOHJsWGJ5VjRqZDJCWHF2OHdrVmNCUGpyMmZLU2MwMkJWeUhUUkpfeW9XWkliN0dLWU56REdxY2NpemRJWDhsRDRUc1ZPbVRrZDc1NURQcWlSZ19Yd1Z5aGlBS18tcThvMEhtbkZjcjFTTS1tUWJZTkh5YmxWbVBOb0gwLVFMNnYxOWJ3aVJfYkxKVnF4SHhqMw?oc=5"
-        }
-      ]
-    },
-    {
-      "competitor_group": "Itaú/Íon",
-      "matched_alias": "Itaú investimentos",
-      "title": "OranjeBTC (OBTC3) anuncia data de estreia do primeiro ETF de ‘Bitcoin Treasuries’ na B3; Itaú BBA será distribuir do ativo - moneytimes.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMkxMNFRGdjBxOHRVMXExbWRVaHNsUVpXd213dklmVWQ4SGJPSkcyZ3otbDFkQnF3ZmlXc0ZqeFhmVVZrX0xwN0I5cnpELVlsM3g1OTJMbWRJVG9INElxa0M2ZlRwMzU5b3B1c2tiSTlWUGpQcEdGZXpjeUxvMVFzemhRUGNHN3RySFFiaFIxTFFYZnk5eHI2THJZM3plckd6djBhTUp4cGhvWm41eDI1ZHJBczJ1VWhQQTFGOE9wMUFnUnpKcFBGZHotTGdjSG95dkpGQ3NWTV9XY3dmSC1IR0pIX0liWGhY?oc=5",
-      "source": "moneytimes.com.br",
-      "published_at": "2026-09-11T18:07:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMkxMNFRGdjBxOHRVMXExbWRVaHNsUVpXd213dklmVWQ4SGJPSkcyZ3otbDFkQnF3ZmlXc0ZqeFhmVVZrX0xwN0I5cnpELVlsM3g1OTJMbWRJVG9INElxa0M2ZlRwMzU5b3B1c2tiSTlWUGpQcEdGZXpjeUxvMVFzemhRUGNHN3RySFFiaFIxTFFYZnk5eHI2THJZM3plckd6djBhTUp4cGhvWm41eDI1ZHJBczJ1VWhQQTFGOE9wMUFnUnpKcFBGZHotTGdjSG95dkpGQ3NWTV9XY3dmSC1IR0pIX0liWGhY?oc=5\" target=\"_blank\">OranjeBTC (OBTC3) anuncia data de estreia do primeiro ETF de ‘Bitcoin Treasuries’ na B3; Itaú BBA será distribuir do ativo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">moneytimes.com.br</font>",
-      "source_indices": [
-        78,
-        81
-      ],
-      "primary_index": 81,
-      "axes": [
-        "Produtos Novos"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": true,
-      "trigger_reason": "LANC",
-      "why_it_matters": "O Itaú BBA atua na estruturação e distribuição do primeiro ETF de Bitcoin Treasuries na B3, ampliando a oferta de produtos cripto para o investidor de varejo e pressionando concorrentes a diversificar.",
-      "relevance": "alta",
-      "also_reported_by": [
-        {
-          "source": "SpaceMoney",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TUk4wN0diU2dRWUl6eTMzbjZwU0kzd2o4Sy11aVJMeUI2NkJ6c2Y4bmp3NzE1bzlBOUF5QUZxZ2RySjZUeEs1cldpV2I2RkUwSW9WeklmZmlkLXQxUGgxVWYwVzR5TUpERnMwZWdEcUEyMFlsQllkMlV2dW9xZw?oc=5"
-        }
-      ]
-    },
     {
       "competitor_group": "XP/Clear/Rico",
       "matched_alias": "XP (app principal)",
@@ -144,29 +28,6 @@
     {
       "competitor_group": "Nubank/NuInvest",
       "matched_alias": "Nubank",
-      "title": "Rombo na Americanas (AMER3) afeta clientes do Nubank que aplicavam em fundo de renda fixa - trademap.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91RUUwUnFyZ2RwbU45NUJwenRuQnBxTGxZRFBsQmFQSGllRUJsby1tNTN0UFFydDRfMDhQWWUyM3pTMDNJWE9qTmozcXZWZmZ5WUFJOFF1eHg?oc=5",
-      "source": "trademap.com.br",
-      "published_at": "2026-09-12T01:21:55+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE91RUUwUnFyZ2RwbU45NUJwenRuQnBxTGxZRFBsQmFQSGllRUJsby1tNTN0UFFydDRfMDhQWWUyM3pTMDNJWE9qTmozcXZWZmZ5WUFJOFF1eHg?oc=5\" target=\"_blank\">Rombo na Americanas (AMER3) afeta clientes do Nubank que aplicavam em fundo de renda fixa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">trademap.com.br</font>",
-      "source_indices": [
-        57
-      ],
-      "primary_index": 57,
-      "axes": [
-        "Produtos Novos",
-        "Risco/Regulação"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": false,
-      "trigger_reason": null,
-      "why_it_matters": "O caso Americanas afeta clientes do Nubank que investiam em fundo de renda fixa, expondo risco reputacional e de adequação de produtos de investimento oferecidos pela plataforma.",
-      "relevance": "média",
-      "also_reported_by": []
-    },
-    {
-      "competitor_group": "Nubank/NuInvest",
-      "matched_alias": "Nubank",
       "title": "Nubank (NUBR33) anuncia nova forma de empréstimo para investidores - Estadão",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTc0MF82NmFGcG9IWUhYWEtDSEw1b3BfX0dwdW1tNHJ4ZmVoX2FZc0xCOE4welRZUzRZYWRjVVh1cTN0RExpNFdHd29UdmlGVlJ6RHNqMVNOdlF4aF84MGZEMjJ3ejMwWGdMT2dwUVk3SEJzeE02Q3d6ZVQxUUhrWWtpSUdrLVdwNlV2cVZ6WTNieHpSaVFYQ0twTVBOd2vSAaQBQVVfeXFMUGp0ZGk0blZnU2JEMEpCY1Vza3FiVWdzOWxUZEFINnVlVXRtM3Fjcm5POVBYZVBjNkx5OEtCMDVpSFZha2F2dWptY3YwbnZMZWVyaEtxLUJuQVRIenU4ODNpV0FuUWhfVjA0Q241djNXZ0lFYXVxLW40OGotd21zcHR6b0luZ3VKOTNIQmM3NFdudF95UjRGcGM1LVE4eUh2Wm9aVkM?oc=5",
       "source": "Estadão",
@@ -184,28 +45,6 @@
       "trigger_reason": "LANC",
       "why_it_matters": "O Nubank amplia sua oferta de crédito para investidores, um movimento que pode aumentar o engajamento e a retenção de clientes na plataforma de investimentos, pressionando concorrentes a oferecer produtos similares.",
       "relevance": "alta",
-      "also_reported_by": []
-    },
-    {
-      "competitor_group": "Nubank/NuInvest",
-      "matched_alias": "Nubank",
-      "title": "O que esperar da expansão global do Nubank nos Estados Unidos - EuQueroInvestir",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX2o3b1BhT3pFRFlnTnNiQjVrVE1FMG9Rd3FPMzNlZTlnajF2ajNLX0RlSF9CeGh0WWMtV29xT25HUjY3Q1l6R3A3Q3JhZTk3TmdkYy1iT0FfVXNaX0l4MkFma3JaT3hpbE1adnUwTEg0R2txSG9UVnVKaWZaeXVZY19FV0ljYlNtNmhlamt5em5hZk1WV0duXzc2MA?oc=5",
-      "source": "EuQueroInvestir",
-      "published_at": "2026-09-11T22:39:48+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOX2o3b1BhT3pFRFlnTnNiQjVrVE1FMG9Rd3FPMzNlZTlnajF2ajNLX0RlSF9CeGh0WWMtV29xT25HUjY3Q1l6R3A3Q3JhZTk3TmdkYy1iT0FfVXNaX0l4MkFma3JaT3hpbE1adnUwTEg0R2txSG9UVnVKaWZaeXVZY19FV0ljYlNtNmhlamt5em5hZk1WV0duXzc2MA?oc=5\" target=\"_blank\">O que esperar da expansão global do Nubank nos Estados Unidos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EuQueroInvestir</font>",
-      "source_indices": [
-        61
-      ],
-      "primary_index": 61,
-      "axes": [
-        "Produtos Novos"
-      ],
-      "confirmation": "especulativo",
-      "daily_trigger": false,
-      "trigger_reason": null,
-      "why_it_matters": "A expansão global do Nubank nos EUA é um movimento estratégico de longo prazo, mas não impacta diretamente o cliente investidor brasileiro no curto prazo.",
-      "relevance": "média",
       "also_reported_by": []
     },
     {
@@ -4898,6 +4737,89 @@
         {
           "source": "BitNotícias",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOampUWUxMTHdCMDlaR0JKVE03dTJkZFRKNG5yeFVsQ0NuSEtTb0E2cXdCUVllRXNwNENqcUtsR0dLU1YxSDNqZnJRQUZPWmx1QTBIOUlxZ0g2WnF5blVta1l5T055S2lSbmJxTmFKUklHVmxRcjNHc0o1UlRpQnprOGtoTWU?oc=5"
+        }
+      ]
+    },
+    {
+      "competitor_group": "BTG Pactual",
+      "matched_alias": "BTG Pactual",
+      "title": "De olho em novos negócios, BTG Pactual intensifica aproximação com startups e fundos - Exame",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYVRFLUFfOTBWM0E2S1Zacnh0WEV0TWZaaUl0RU9ieC1xeHdQcGdvdFAxZWNxLXdQQzNxaEFFSmdTSHdUOTF0ZjdCd2tfWU5hd1VycW1VdF9ZOW9ISmZJLWpLRjIxVXF3S1M1OFFNLWltMlBMM1VNdzlacmVOSEhMVHpDeDF5TTFPaVpoNEFHRUtGTjNEM3Nab1pIWkJPQ2NOYUlKSlBqSEt4N3FwbF9BMg?oc=5",
+      "source": "Exame",
+      "published_at": "2026-12-10T02:25:39+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQYVRFLUFfOTBWM0E2S1Zacnh0WEV0TWZaaUl0RU9ieC1xeHdQcGdvdFAxZWNxLXdQQzNxaEFFSmdTSHdUOTF0ZjdCd2tfWU5hd1VycW1VdF9ZOW9ISmZJLWpLRjIxVXF3S1M1OFFNLWltMlBMM1VNdzlacmVOSEhMVHpDeDF5TTFPaVpoNEFHRUtGTjNEM3Nab1pIWkJPQ2NOYUlKSlBqSEt4N3FwbF9BMg?oc=5\" target=\"_blank\">De olho em novos negócios, BTG Pactual intensifica aproximação com startups e fundos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Exame</font>",
+      "source_indices": [
+        56
+      ],
+      "primary_index": 56,
+      "axes": [
+        "Produtos Novos"
+      ],
+      "confirmation": "confirmado",
+      "daily_trigger": false,
+      "trigger_reason": null,
+      "why_it_matters": "Aproximação do BTG com startups é movimento corporativo/estratégico, sem produto novo para o investidor de varejo.",
+      "relevance": "média",
+      "also_reported_by": []
+    },
+    {
+      "competitor_group": "Itaú/Íon",
+      "matched_alias": "Itaú investimentos",
+      "title": "Itaú recebe aval do ‘FGC americano’ para ter um banco nos EUA - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTZkcm01WGM0Ylo1MndPbUdqNjFIWHl1SlZpYmNnS19Cak90UmhscGxZb2VkLUhhMkZhWUFFQkpRN2lES2lKZHNWZm5xZFZhSjB4TlZXbldNdDFwOHVqemxTYnZjZFFnMjdyMzR2TTBjbXU2X29qU0U1QTNlOGdjTGdMQUwxUGNZUlhsdnpCWU1VTWpyUXZPemhHUlAyN0NibkF0bkZveDFxREI2Ml9sWjQtdjJuX3p2b0VBMtIBwgFBVV95cUxQN2xobmpNYzJOT0lOamF1OC1CaVR3d1RXNEVTYlVoaVR1MkRRN1lHNzhaQkNvWjFwZG1fT0xITUdzTTZ1TXJBZlhabWNBVTNRSTAzUkFqS0VXMEh0OXFVdVpiMmhsRDFkamZ6QnFERHVaUmNsejNucGI5dlhjWFkxSjFUNFRKWnNlRXBTMjc0bDBzMnpWc3BfWEk2c1F6UTFzWG1ITk15UlAyWGl3WVZnOWs3a0w5eUNURDRHVTl2aV9LQQ?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-10T20:03:57+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTZkcm01WGM0Ylo1MndPbUdqNjFIWHl1SlZpYmNnS19Cak90UmhscGxZb2VkLUhhMkZhWUFFQkpRN2lES2lKZHNWZm5xZFZhSjB4TlZXbldNdDFwOHVqemxTYnZjZFFnMjdyMzR2TTBjbXU2X29qU0U1QTNlOGdjTGdMQUwxUGNZUlhsdnpCWU1VTWpyUXZPemhHUlAyN0NibkF0bkZveDFxREI2Ml9sWjQtdjJuX3p2b0VBMtIBwgFBVV95cUxQN2xobmpNYzJOT0lOamF1OC1CaVR3d1RXNEVTYlVoaVR1MkRRN1lHNzhaQkNvWjFwZG1fT0xITUdzTTZ1TXJBZlhabWNBVTNRSTAzUkFqS0VXMEh0OXFVdVpiMmhsRDFkamZ6QnFERHVaUmNsejNucGI5dlhjWFkxSjFUNFRKWnNlRXBTMjc0bDBzMnpWc3BfWEk2c1F6UTFzWG1ITk15UlAyWGl3WVZnOWs3a0w5eUNURDRHVTl2aV9LQQ?oc=5\" target=\"_blank\">Itaú recebe aval do ‘FGC americano’ para ter um banco nos EUA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Estadão</font>",
+      "source_indices": [
+        67,
+        69,
+        72
+      ],
+      "primary_index": 72,
+      "axes": [
+        "Risco/Regulação"
+      ],
+      "confirmation": "confirmado",
+      "daily_trigger": false,
+      "trigger_reason": null,
+      "why_it_matters": "Licença bancária do Itaú nos EUA é expansão internacional corporativa; contexto estratégico, não sinal de campo para o investidor de varejo.",
+      "relevance": "média",
+      "also_reported_by": [
+        {
+          "source": "Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOG1FeU9lVW1Ga0dSelQzSFNxMnp4WFJXMnQ0RlFDN2lCN2hhdFd5a2JpRGlzanZIQ05rMEN3TGRoUFhRWjZyb2FyZXk4eE1qMnJfaUY0aDdsMXVBdUlMVjhJT3Vsa0I0aVoxUUV6VzdvVXBZMndFdWVhS2FVcVNiZ01sVC1QYkV4YWZtcEV4OXdNcllNVkRIV1dXYlBBMkI0YUpqS1ROc1RVYnhfZU1lWFhsX0xwLUpYeVFZT01velZOWXAwYlNMZGFDZktiaEJlckoyZFhlTFNrNDMzQ2tz?oc=5"
+        },
+        {
+          "source": "NeoFeed",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ0w0Y0FQeG5MUnNvbDcyeFlLdUNHZXNxMWxWLXZvRWtvRzgwV1JZUmNWREV0blR1R25XRDJ2UEV4TUNCZ2tDWFF3dVViaGtpM0VieDhGbUpSQVJtVFM0QVhmSUFGZi1kNWlGSEtsUVlJMU5SYmRKand5NWk5QllGdXRPckNsZExVdE9PUWJZQS1sR1ZYYnNmSENCdDZSLTN1Wk85ZXh0emJQUkFoOGQ4RnllYUxZVUo0?oc=5"
+        }
+      ]
+    },
+    {
+      "competitor_group": "Itaú/Íon",
+      "matched_alias": "Itaú investimentos",
+      "title": "Itaú vai oferecer carteiras administradas de aplicações no exterior para investidor de varejo - Valor Econômico",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeklnLVFyYngzR3U2akIyV0ZiYkNfSV9MeURNQ19VMHJHY01heFBqTFY1OXVJcUhNelNhWmtNMGlTRGdFQVZWcHNua1RqRmx2NlByN0tGQ2hiN0FLcFc3MmpqaW9DVGcwbUtVRF9xMndPbmpqWnZRY19XR1hMT0llMHJKLWhOWi1xRnJsdjlqVXhzLU5zbm1GTXdjbGJIWGdPTjBLREJKb3l4elFscDlNWVBjcTlGYTB1X2ZPLW1vaEM3N2lLS1E2d3Q0Nm52NHpJLUNVSHdEUkxpclk4UlFqRDN30gHwAUFVX3lxTE5GVVh0dzMzeThibHEwWWRzcS1OVUlyWkM2emc4VGhQM1p3UEItWGczTVVBZ2NIWW50M0F6cVQxOGdYanVCc0FhZTk0QmpGSUVRRGVXN3hEMGdXTTJHR3otUFlCNjRsZWhjUXhiODZwSFBGR2dDNHh4V0syWWFucm9zaUZrTXRqZDY0VGRZYXhiWG1oNlBhS21FcGRrM253Q3Y5ejg2ZE03VkVodWFWWXdqT01wcG9FSmtGalBldUQwR25VSEtoQ1FfSndtb3FISnFHSEg2bUdpTDdVc1liYnRjM2pNcXdJQnd6RF9PS2c2RQ?oc=5",
+      "source": "Valor Econômico",
+      "published_at": "2026-12-10T23:18:12+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeklnLVFyYngzR3U2akIyV0ZiYkNfSV9MeURNQ19VMHJHY01heFBqTFY1OXVJcUhNelNhWmtNMGlTRGdFQVZWcHNua1RqRmx2NlByN0tGQ2hiN0FLcFc3MmpqaW9DVGcwbUtVRF9xMndPbmpqWnZRY19XR1hMT0llMHJKLWhOWi1xRnJsdjlqVXhzLU5zbm1GTXdjbGJIWGdPTjBLREJKb3l4elFscDlNWVBjcTlGYTB1X2ZPLW1vaEM3N2lLS1E2d3Q0Nm52NHpJLUNVSHdEUkxpclk4UlFqRDN30gHwAUFVX3lxTE5GVVh0dzMzeThibHEwWWRzcS1OVUlyWkM2emc4VGhQM1p3UEItWGczTVVBZ2NIWW50M0F6cVQxOGdYanVCc0FhZTk0QmpGSUVRRGVXN3hEMGdXTTJHR3otUFlCNjRsZWhjUXhiODZwSFBGR2dDNHh4V0syWWFucm9zaUZrTXRqZDY0VGRZYXhiWG1oNlBhS21FcGRrM253Q3Y5ejg2ZE03VkVodWFWWXdqT01wcG9FSmtGalBldUQwR25VSEtoQ1FfSndtb3FISnFHSEg2bUdpTDdVc1liYnRjM2pNcXdJQnd6RF9PS2c2RQ?oc=5\" target=\"_blank\">Itaú vai oferecer carteiras administradas de aplicações no exterior para investidor de varejo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Valor Econômico</font>",
+      "source_indices": [
+        68,
+        70
+      ],
+      "primary_index": 68,
+      "axes": [
+        "Produtos Novos"
+      ],
+      "confirmation": "confirmado",
+      "daily_trigger": true,
+      "trigger_reason": "LANC",
+      "why_it_matters": "Itaú levará carteiras administradas com ativos no exterior ao varejo em 2027, ampliando a oferta de investimento internacional para pessoa física — concorrência direta em produtos para o cliente de varejo.",
+      "relevance": "alta",
+      "also_reported_by": [
+        {
+          "source": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ1J1YVhDSFVESU1LLU5HQmpmcjlqaWM0amVCNXJRMGlzQ0hNOENra2ZPZGlSTmIxX0J2YkY1b2o0LS1EOTYyNWROWmsyNXZRZDdjUlBUTlpLeXZ0T2V2ZUdyc3Nra0hyUmotOFBvZ2poZHlpTEtjc2IwSzhVUjBZWkJjSkdGMmlfNHpuUmhqbkFJd3huMVpNUFRQLWY1UE1KSDljbDNvSnhmYmo3M01nUWdxdlR0RU1MSnA2Rjdvd1NMTG5nU1ktYlg4b0NXZjd5bmhoc0I1WEzSAd4BQVVfeXFMT2VPc01yay02c0ZvVnRGbU1XdTViUk9ybk53eTZiV21vYzRKU2V5SU9Lc1MtQm91MG02RDZmWXM5cFA4TFJSaS1KUlRNNmFsLWJmcVNUNlpDbnVEWEFOQlhhemJnUTNrb2o1bGR4UjMtUFJkSzBJZkpHWkJseUNkTWFzc2tLX3pweFRGd2FfQi1YMFpuTkpvdzg0SnhYbXF6eUdPVGFyR3JOUnhhUzlkb1lXZXlQb3pwa1UwemxBeUpONFF0M1lkWWlIQzlRTWFHYnEwbWRBMnJ4aFdtbTJB?oc=5"
         }
       ]
     }
