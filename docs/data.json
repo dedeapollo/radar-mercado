@@ -1,52 +1,6 @@
 {
-  "generated_at": "2026-12-11T02:56:09.269437+00:00",
+  "generated_at": "2026-12-12T02:55:53.402291+00:00",
   "items": [
-    {
-      "competitor_group": "XP/Clear/Rico",
-      "matched_alias": "XP (app principal)",
-      "title": "XP (app principal): pico de reclamações de mau funcionamento na Play Store (5 avaliações negativas citando indisponibilidade em 48h)",
-      "link": "https://play.google.com/store/apps/details?id=br.com.xp.carteira&hl=pt_BR&gl=BR",
-      "source": "Google Play (reviews)",
-      "published_at": "2026-09-12T13:11:11.746216+00:00",
-      "summary": "7 avaliações de 1-2 estrelas na janela, 5 delas citando problemas de funcionamento. Amostras: \"não consigo falar com xp,estão me cobrando uma venda descoberta que já foi fechada estão fazendo ch…\" | \"Desisti de abrir uma conta pq o app só dá erro no cadastro\" | \"Sempre travando e não abre a conta investimento.\"",
-      "channel": "incident",
-      "source_indices": [
-        102
-      ],
-      "primary_index": 102,
-      "axes": [
-        "Tecnologia",
-        "RV/Trading"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": true,
-      "trigger_reason": "INC",
-      "why_it_matters": "Pico de reclamações de mau funcionamento no app da XP, com menções a erros de cadastro e travamentos, pode indicar instabilidade operacional e afetar a experiência do investidor pessoa física.",
-      "relevance": "alta",
-      "also_reported_by": []
-    },
-    {
-      "competitor_group": "Nubank/NuInvest",
-      "matched_alias": "Nubank",
-      "title": "Nubank (NUBR33) anuncia nova forma de empréstimo para investidores - Estadão",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTc0MF82NmFGcG9IWUhYWEtDSEw1b3BfX0dwdW1tNHJ4ZmVoX2FZc0xCOE4welRZUzRZYWRjVVh1cTN0RExpNFdHd29UdmlGVlJ6RHNqMVNOdlF4aF84MGZEMjJ3ejMwWGdMT2dwUVk3SEJzeE02Q3d6ZVQxUUhrWWtpSUdrLVdwNlV2cVZ6WTNieHpSaVFYQ0twTVBOd2vSAaQBQVVfeXFMUGp0ZGk0blZnU2JEMEpCY1Vza3FiVWdzOWxUZEFINnVlVXRtM3Fjcm5POVBYZVBjNkx5OEtCMDVpSFZha2F2dWptY3YwbnZMZWVyaEtxLUJuQVRIenU4ODNpV0FuUWhfVjA0Q241djNXZ0lFYXVxLW40OGotd21zcHR6b0luZ3VKOTNIQmM3NFdudF95UjRGcGM1LVE4eUh2Wm9aVkM?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-09-12T08:01:52+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTc0MF82NmFGcG9IWUhYWEtDSEw1b3BfX0dwdW1tNHJ4ZmVoX2FZc0xCOE4welRZUzRZYWRjVVh1cTN0RExpNFdHd29UdmlGVlJ6RHNqMVNOdlF4aF84MGZEMjJ3ejMwWGdMT2dwUVk3SEJzeE02Q3d6ZVQxUUhrWWtpSUdrLVdwNlV2cVZ6WTNieHpSaVFYQ0twTVBOd2vSAaQBQVVfeXFMUGp0ZGk0blZnU2JEMEpCY1Vza3FiVWdzOWxUZEFINnVlVXRtM3Fjcm5POVBYZVBjNkx5OEtCMDVpSFZha2F2dWptY3YwbnZMZWVyaEtxLUJuQVRIenU4ODNpV0FuUWhfVjA0Q241djNXZ0lFYXVxLW40OGotd21zcHR6b0luZ3VKOTNIQmM3NFdudF95UjRGcGM1LVE4eUh2Wm9aVkM?oc=5\" target=\"_blank\">Nubank (NUBR33) anuncia nova forma de empréstimo para investidores</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Estadão</font>",
-      "source_indices": [
-        59
-      ],
-      "primary_index": 59,
-      "axes": [
-        "Produtos Novos"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": true,
-      "trigger_reason": "LANC",
-      "why_it_matters": "O Nubank amplia sua oferta de crédito para investidores, um movimento que pode aumentar o engajamento e a retenção de clientes na plataforma de investimentos, pressionando concorrentes a oferecer produtos similares.",
-      "relevance": "alta",
-      "also_reported_by": []
-    },
     {
       "competitor_group": "XP/Clear/Rico",
       "matched_alias": "XP Investimentos",
@@ -4820,6 +4774,40 @@
         {
           "source": "Estadão",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ1J1YVhDSFVESU1LLU5HQmpmcjlqaWM0amVCNXJRMGlzQ0hNOENra2ZPZGlSTmIxX0J2YkY1b2o0LS1EOTYyNWROWmsyNXZRZDdjUlBUTlpLeXZ0T2V2ZUdyc3Nra0hyUmotOFBvZ2poZHlpTEtjc2IwSzhVUjBZWkJjSkdGMmlfNHpuUmhqbkFJd3huMVpNUFRQLWY1UE1KSDljbDNvSnhmYmo3M01nUWdxdlR0RU1MSnA2Rjdvd1NMTG5nU1ktYlg4b0NXZjd5bmhoc0I1WEzSAd4BQVVfeXFMT2VPc01yay02c0ZvVnRGbU1XdTViUk9ybk53eTZiV21vYzRKU2V5SU9Lc1MtQm91MG02RDZmWXM5cFA4TFJSaS1KUlRNNmFsLWJmcVNUNlpDbnVEWEFOQlhhemJnUTNrb2o1bGR4UjMtUFJkSzBJZkpHWkJseUNkTWFzc2tLX3pweFRGd2FfQi1YMFpuTkpvdzg0SnhYbXF6eUdPVGFyR3JOUnhhUzlkb1lXZXlQb3pwa1UwemxBeUpONFF0M1lkWWlIQzlRTWFHYnEwbWRBMnJ4aFdtbTJB?oc=5"
+        }
+      ]
+    },
+    {
+      "competitor_group": "XP/Clear/Rico",
+      "matched_alias": "XP Investimentos",
+      "title": "XP lança a sua IA para apoiar o investidor, a Expert AI - Mobile Time",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wY0Y4ZEJRb0xYREtpc0F1TUFvTXUzeVNZYWo1OXZnUTRSbC1GRlJNM3I5cmNIYkJ2aDBCYV9nUlhMMFUzV1NUSVRIcURhUGh1WF9RVFQyejVqanR5NFdOQU5vRm9WcmNtMUxZazVoNDhaLUlYM0g3Qw?oc=5",
+      "source": "Mobile Time",
+      "published_at": "2026-12-11T22:53:59+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5wY0Y4ZEJRb0xYREtpc0F1TUFvTXUzeVNZYWo1OXZnUTRSbC1GRlJNM3I5cmNIYkJ2aDBCYV9nUlhMMFUzV1NUSVRIcURhUGh1WF9RVFQyejVqanR5NFdOQU5vRm9WcmNtMUxZazVoNDhaLUlYM0g3Qw?oc=5\" target=\"_blank\">XP lança a sua IA para apoiar o investidor, a Expert AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mobile Time</font>",
+      "source_indices": [
+        0,
+        17,
+        24
+      ],
+      "primary_index": 17,
+      "axes": [
+        "Produtos Novos",
+        "Tecnologia"
+      ],
+      "confirmation": "confirmado",
+      "daily_trigger": true,
+      "trigger_reason": "LANC",
+      "why_it_matters": "XP lança assistente de IA (Expert AI) para investidores sem assessoria humana, ampliando alcance a clientes de menor porte e pressionando concorrentes a oferecer orientação automatizada no varejo.",
+      "relevance": "alta",
+      "also_reported_by": [
+        {
+          "source": "O GLOBO",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcndNS2tHM0RKNzRndk1IamdnT1l2QVRMbFZDYnFnNzA2dkJFd01GYWpzU0tZTHBIWlFZVTkxSUhUZHRLUUdFWVp6aFhGSGs3YW9rLUttM0dFeGtiakVYS19MNF9UWjYxaHh0bEl1ZzRpcWN1dzhBQUxQUTBXOE5kTFBXZGZ3U1RVdHdoeXlhTkV2eVdlY2otZHF5ckhrdTlwaXk1NFdMWjZ0VnROWXdqV25QU3E5MkhOWWx1YjVrUU02blhYeVZSR1dqQzRnQm1RVldv0gHiAUFVX3lxTE9DcldWUUV6RzdoQUtBaFpmdHhkMFRWbC02Z29Na1V3cUdLaTZSdEdVaXRnU0YyUXJHMW8zVWFlQXNPWmJfekpjS1FwOUZvYWlFZHNDOXhORDBfY3FNYWpVZU9LMnIyanl6X0tUTW1tenZhVUhuVUhGMlpjTHpiVHpMSTRNUUtOakl2Mmw2ZnpqQTNIQXpvTU9NVzYwN1NMeDZBMmhybTdmaG1mbVdkdU1yVEtucm5Ld3JLcWdxRExFNkpLd0hsdVItMmw2QzVYdDlXTFRkdzhQeXBBekFNZWRIOFE?oc=5"
+        },
+        {
+          "source": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdC1UU2VQUk5XSTU0SW9MU3JJLXZBX3lnaTdlam9Ia3VjRHNncksxXzhmdGZzbkJEdTd2SDhpaGJaSnAzNVdvYkxEdVJuZGdvdnpQWnJuc2xjaktmd21JSmd4WmhQeUdLbFZYdUZsUjRMaEE4eHN1cDJYekZGc1pzc1ZFSVp4MXYxTmxaSlMzc2lmaVB6THlYU3lDN2xha1VMZEVtbDJ1SFIycGxtYkxiX1d2QkhPTVRaR0tQLW15V2FsOEMxNUNQU1pyRUhEZTZ0eXfSAdcBQVVfeXFMUHUwLVJaZWVfb25lV0diSlgzelFFVmdfWHlTRzJXejVjYTdLWTFiVmlFSUdSVGhxWnFVQWRaT2s2dG13VTlmdVhhVUkwNV9JSHFSSGdvXzRPT25pQlZlbUpmNWQ0NUZ0cVF1YUh4UXVwSlhOZ0xaa2kzazVJQ0VSTElXd1FUMUZTcEpueklOTWNJNW5SV085ekRJakVia3U5VktyY2tIVmZoWl9CdTZKelh1by01TkZfVzVsZ3p0cnYwYTJMNGZPY0lnc0YzNVRsSzF3U0pLaHc?oc=5"
         }
       ]
     }
