@@ -8687,5 +8687,49 @@
     "why_it_matters": "Itaú passa a oferecer carteiras administradas de aplicações no exterior para o pequeno investidor, ampliando o acesso a produtos globais no varejo e pressionando corretoras em oferta internacional.",
     "relevance": "alta",
     "also_reported_by": []
+  },
+  {
+    "competitor_group": "Itaú/Íon",
+    "matched_alias": "Itaú investimentos",
+    "title": "Offshore para todos: depois do private, Itaú prepara carteiras administradas globais da Avenue para todos os clientes - Seu Dinheiro",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT2VDUm0zQlNZbXpzN2pucnlSWC1LY3JKdE9DMlE2b1EwMlhYZFFxeTJ2S05WbHFNbVNDbWFBeVhVTUxPTGVVQ0RPb214TVpFNkRlQkEtVGRNZTdyYmN5VmllbzRfc0pZaUJSaG5ZSmhtUmhiWVVSeHJWYW9yVmlQd3JMRGlNQ2lER0UxVFk2bk1Fa2RUXzhDWUJ6MTd0Wm1KaTR1dl80ZHpob0QySUc5d1pCVm93RHJqQ0VMTmNrZ045Mzg?oc=5",
+    "source": "Seu Dinheiro",
+    "published_at": "2026-12-11T16:34:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT2VDUm0zQlNZbXpzN2pucnlSWC1LY3JKdE9DMlE2b1EwMlhYZFFxeTJ2S05WbHFNbVNDbWFBeVhVTUxPTGVVQ0RPb214TVpFNkRlQkEtVGRNZTdyYmN5VmllbzRfc0pZaUJSaG5ZSmhtUmhiWVVSeHJWYW9yVmlQd3JMRGlNQ2lER0UxVFk2bk1Fa2RUXzhDWUJ6MTd0Wm1KaTR1dl80ZHpob0QySUc5d1pCVm93RHJqQ0VMTmNrZ045Mzg?oc=5\" target=\"_blank\">Offshore para todos: depois do private, Itaú prepara carteiras administradas globais da Avenue para todos os clientes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seu Dinheiro</font>",
+    "source_indices": [
+      31
+    ],
+    "primary_index": 31,
+    "axes": [
+      "Produtos Novos"
+    ],
+    "confirmation": "confirmado",
+    "daily_trigger": true,
+    "trigger_reason": "LANC",
+    "why_it_matters": "O Itaú democratiza carteiras administradas globais via Avenue para o varejo, ampliando o acesso a offshore e pressionando corretoras a oferecer produtos internacionais acessíveis.",
+    "relevance": "alta",
+    "also_reported_by": []
+  },
+  {
+    "competitor_group": "Itaú/Íon",
+    "matched_alias": "Itaú investimentos",
+    "title": "Itaú avança para abrir banco nos EUA e mira clientes milionários - Exame",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHRGZ0pkaUNVOVh4TmZVOGc0QjFHWElzRDFUQkRUQ0ZZdlBKQTZfTVB5Qm4zc1pEYWhBRm1aZnEyNHZmVWtJLU1zR2pVOGp1ZWRwcDdiMHVHTC02XzJfQ3pKNWNBbFd4d3NIV3BSamR0SlZOLXR2eVhpY0VpWUpNYURubmdoSURUUVhWUmlhOHR3SlNjWDhDc1V2N0hiQnJX?oc=5",
+    "source": "Exame",
+    "published_at": "2026-12-11T12:51:43+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHRGZ0pkaUNVOVh4TmZVOGc0QjFHWElzRDFUQkRUQ0ZZdlBKQTZfTVB5Qm4zc1pEYWhBRm1aZnEyNHZmVWtJLU1zR2pVOGp1ZWRwcDdiMHVHTC02XzJfQ3pKNWNBbFd4d3NIV3BSamR0SlZOLXR2eVhpY0VpWUpNYURubmdoSURUUVhWUmlhOHR3SlNjWDhDc1V2N0hiQnJX?oc=5\" target=\"_blank\">Itaú avança para abrir banco nos EUA e mira clientes milionários</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Exame</font>",
+    "source_indices": [
+      32
+    ],
+    "primary_index": 32,
+    "axes": [
+      "Produtos Novos"
+    ],
+    "confirmation": "confirmado",
+    "daily_trigger": false,
+    "trigger_reason": null,
+    "why_it_matters": "Expansão bancária do Itaú nos EUA para clientes milionários é contexto estratégico de atacado/private, sem mudança direta para o investidor de varejo.",
+    "relevance": "média",
+    "also_reported_by": []
   }
 ]
