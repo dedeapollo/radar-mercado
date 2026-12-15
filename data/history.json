@@ -8731,5 +8731,59 @@
     "why_it_matters": "Expansão bancária do Itaú nos EUA para clientes milionários é contexto estratégico de atacado/private, sem mudança direta para o investidor de varejo.",
     "relevance": "média",
     "also_reported_by": []
+  },
+  {
+    "competitor_group": "BTG Pactual",
+    "matched_alias": "BTG Pactual",
+    "title": "BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok - Valor Econômico",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLU9JdkZacFRHVS03RFZhTHFXN1RoaTJPWTUyQklfWVBCY0dQMHBrNzVic0tCTnRLM3k0RlFZWGVMSlBiT2QwN2R4WDZzMk5DVjhOZllObGJKUUtBeGN5R05ZdHVybjRmRFZFcnJYa0ZkenB6emRWVGlQWUMyLVBfQmVWTmtYU1IxVDNETzBqOVhtUEJNbV9yVEIwMVUwMGVULUd0Mmgyamc3aUt2N3lYTC13enp2NlRsejZWU1hLUG9Cb252N2did0lEONIB2gFBVV95cUxQdnRFRWNhbVZHbjB3aXllc01OWUZxM3UxMXNGWTZQY3hET3QwTVZ0Vm5fNEI1SWZKRWRaRWdtalBYWm03U2phMXFVMGp3ZmtoY2Fxbk9kNk5pdkd0MVB5MDdzem1WMVBvT1NRU2dxREdQbTJubXpBUDZKZHZWNVkxTGpTZUQ5SnViTjJ4cEN2TTZraWdVVHN0ZGQ2WFgtbkJpSGFsdmZ1S2w5aF9NRDdubGVNYUxtREJRX2JROWNaNEk5VE02SXE0ek43T1E5LXMwRG95ZkVMZkg3QQ?oc=5",
+    "source": "Valor Econômico",
+    "published_at": "2026-12-14T14:59:52+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNLU9JdkZacFRHVS03RFZhTHFXN1RoaTJPWTUyQklfWVBCY0dQMHBrNzVic0tCTnRLM3k0RlFZWGVMSlBiT2QwN2R4WDZzMk5DVjhOZllObGJKUUtBeGN5R05ZdHVybjRmRFZFcnJYa0ZkenB6emRWVGlQWUMyLVBfQmVWTmtYU1IxVDNETzBqOVhtUEJNbV9yVEIwMVUwMGVULUd0Mmgyamc3aUt2N3lYTC13enp2NlRsejZWU1hLUG9Cb252N2did0lEONIB2gFBVV95cUxQdnRFRWNhbVZHbjB3aXllc01OWUZxM3UxMXNGWTZQY3hET3QwTVZ0Vm5fNEI1SWZKRWRaRWdtalBYWm03U2phMXFVMGp3ZmtoY2Fxbk9kNk5pdkd0MVB5MDdzem1WMVBvT1NRU2dxREdQbTJubXpBUDZKZHZWNVkxTGpTZUQ5SnViTjJ4cEN2TTZraWdVVHN0ZGQ2WFgtbkJpSGFsdmZ1S2w5aF9NRDdubGVNYUxtREJRX2JROWNaNEk5VE02SXE0ek43T1E5LXMwRG95ZkVMZkg3QQ?oc=5\" target=\"_blank\">BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Valor Econômico</font>",
+    "source_indices": [
+      14,
+      23,
+      24,
+      25,
+      26,
+      27,
+      34
+    ],
+    "primary_index": 14,
+    "axes": [
+      "Tecnologia",
+      "Produtos Novos"
+    ],
+    "confirmation": "confirmado",
+    "daily_trigger": true,
+    "trigger_reason": "LANC",
+    "why_it_matters": "O BTG integra contas e investimentos a assistentes de IA (ChatGPT, Claude, Grok), criando uma camada de consulta e simulação financeira que pode elevar o engajamento e a retenção do investidor pessoa física. É um movimento de CX e tecnologia que pressiona concorrentes a oferecer experiência semelhante.",
+    "relevance": "alta",
+    "also_reported_by": [
+      {
+        "source": "Exame",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTGY4dFhhMzRGS1YxcmhsbzE3MXNxNHpxd192Ykh0Zk4yOXNDVzR1SjFWV2twRWZ3aWdfSU1PVXUyaWo2MlcyMWpkelgwY3lyRjFrbl9heUZtQlNNWWlpa09MbjBac1E0N21TSnFqZDFqQ2xOeThqYjR0TUNsV1hxakJUYUxWbHNBN2F5NHZ0UXZBOWg1aDV2MG5aYmpLYVZsckwyeWQxVk5qcW9oLWdkeA?oc=5"
+      },
+      {
+        "source": "Mobile Time",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GUmpiak9pTF9zOU5lSF9KOGozWWNHbzYxdW1rSkxRN25rS2pTT1BDS2ViNE1NWXE5enl2RDBta0hqb2tmbk9yaUtDUlhiYWFyZ1BNMm9pOW9Da0pWRXEzeWVDRTlwRElQSjlRcWZNVDNYYlNZWl9aZnpsSzB6Zw?oc=5"
+      },
+      {
+        "source": "Investidor10",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONm4xNG5DcmVfVTBudlJPTHhkMjFtUTVLcDhQdWo2elhzczdIWFREUkpaQjBEcFN3bmZoZEVia0NsOWJkVWJBb2hZMmZ2RUxvOEd5Z0hDXzBnRllVSG4zWlJmOGdEYmpnU2hQLVRRZFktU2s2WnhLOEt6eVZ0b2tDRHB0R1hmOUR3UFkyMFVDVm54b3BveG5zM1pjaXRydzRIak5ZSWpXY1VDeEVlb3djSFQxT0h3aDNHYWfSAb8BQVVfeXFMTkltNUltZDl5OW1mZXFaOFNhZ3B4MkF4YVM2UVFsc2g5aGY2UkZxd1ZBOEJvN3hPU2F5Uks1c19iS2w1MUE1Z3k0UG5ld2NHMXhGOUpQbmZHU1g3V2M0eVJCZkJPTHlTZEdCS0pENnQwNm1kU1JKQ3FicVVsRHlfb0N0LUROWGwtM0NxemVmV002dnlhaUFzdW5fdlplcXJoWTRCU2szUVVjWVZrM0c2anJzZUpVYS1WRnNhTG1YQ1U?oc=5"
+      },
+      {
+        "source": "Money Report",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYlJpS3ZGbndJRFBCSnptRWlzeW5pTVNUY0VJOXlHR0tEX1U1TWY4MzE3eGdfcWhTeXJuZVViUUUwNUMwSks0a0dPRlFXU1JvSW5iUzZXZjI0ZTJRZFVBWVZpRVh6VzA2WExsaWhtT3RmcG5kVElmVHVUd0VDU2hrUkxURENsN1R6TW1lWGk5Z0I4bHZjNkdsTEYzM0ozLWg5WkpEUU5Ybw?oc=5"
+      },
+      {
+        "source": "Espaço do Povo",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVXJ6Z2NjTzhxV25kRW45UzdlbXVqektkWHZsUlFWV1JaWFJ6NG9jdVVkcWJZc1RlR2tPZFNOWmxSRGYwTWxZRmhUMDJ1NUw4ajh6X3NiNzJtaGttd2xCVHpyODBoU25ZeTlkU1AxbGhHQQ?oc=5"
+      },
+      {
+        "source": "Kinvo",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTnVoRUpEWTBnM2g0MkFQR21vdkVrZ1dIMENqcl8xZGVOQXlTdVNaTTBnUTB6YTQwT0xpT3hObzVyWENXcHJqejdnS3F0VzFqMmFXMWk4TzNBNVk4UnhtUkhwbDJISnZtc2VvUkhycUw3LVgxNktRc3o5MWZjb1U1SzVWbmVTRGxqa0RKUmJnOUdDLWpxSnhKWVBtcXNsc0tMa0dlWmQ3Yk1xLUt1M01vN3g0ZFVyMFpkUnVvaS0ybjlYVm5FY0lJM3ZIY05JajhQY0g3LQ?oc=5"
+      }
+    ]
   }
 ]
