@@ -1,98 +1,6 @@
 {
-  "generated_at": "2026-12-17T16:07:45.108946+00:00",
+  "generated_at": "2026-12-18T15:58:32.812564+00:00",
   "items": [
-    {
-      "competitor_group": "BTG Pactual",
-      "matched_alias": "BTG Pactual",
-      "title": "Aplicativo do BTG Pactual Empresas fica fora do ar e clientes inundam web de reclamações - ND Mais",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ0poX0VYdWpfZmdvTnVTQ3poQkh3WXRtenZ6bzgzd1VsTEI1Ui1NRUlsdGdkSXVxeWZJNXY4azRPZVF5NXNha2ZWQVd6ckRIRkNTR0R5TWZxbkYzME9lVlotczRpanptNTMwaGw0X1o0WTBNdDkzNlFCU0NUSVd1aVM0dWphLUZmYWZMZF9OUGI2TVJEbW11V3RVLW5fN05oTU15VVJDNEZlWTdGYmVYWlhkUQ?oc=5",
-      "source": "ND Mais",
-      "published_at": "2026-09-18T20:42:44+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ0poX0VYdWpfZmdvTnVTQ3poQkh3WXRtenZ6bzgzd1VsTEI1Ui1NRUlsdGdkSXVxeWZJNXY4azRPZVF5NXNha2ZWQVd6ckRIRkNTR0R5TWZxbkYzME9lVlotczRpanptNTMwaGw0X1o0WTBNdDkzNlFCU0NUSVd1aVM0dWphLUZmYWZMZF9OUGI2TVJEbW11V3RVLW5fN05oTU15VVJDNEZlWTdGYmVYWlhkUQ?oc=5\" target=\"_blank\">Aplicativo do BTG Pactual Empresas fica fora do ar e clientes inundam web de reclamações</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ND Mais</font>",
-      "channel": "incident",
-      "source_indices": [
-        52,
-        101
-      ],
-      "primary_index": 101,
-      "axes": [
-        "Tecnologia"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": true,
-      "trigger_reason": "INC",
-      "why_it_matters": "A indisponibilidade do aplicativo BTG Pactual Empresas gera reclamações públicas e pode afetar a confiança de clientes PJ. Concorrentes podem usar a falha para destacar sua própria estabilidade operacional.",
-      "relevance": "alta",
-      "also_reported_by": [
-        {
-          "source": "ND Mais",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ0poX0VYdWpfZmdvTnVTQ3poQkh3WXRtenZ6bzgzd1VsTEI1Ui1NRUlsdGdkSXVxeWZJNXY4azRPZVF5NXNha2ZWQVd6ckRIRkNTR0R5TWZxbkYzME9lVlotczRpanptNTMwaGw0X1o0WTBNdDkzNlFCU0NUSVd1aVM0dWphLUZmYWZMZF9OUGI2TVJEbW11V3RVLW5fN05oTU15VVJDNEZlWTdGYmVYWlhkUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "competitor_group": "BTG Pactual",
-      "matched_alias": "BTG Pactual",
-      "title": "BTG fecha acordo e assume gestão do Nubank Parque, estádio do Palmeiras - Estadão",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVUNHZlhJZE41SjFxelh0R3V4UzNDUWhUZmQtanZLcEtPc2JXLVRvbnRNM0JCNUgzb3dEcHNaMy0xOHBTeGs1cmdGNEUwXzBrcTFEX080TkowTG5pbm5IUU9ieF94OHV4RDNqRmhxLUpyU2RyeU5lR0U0YmR3N1VobTRlVlI3cFNHOW1YZ3JaWXp1TUJSeGw5QUdfSVZpckRxaG9oX0ttZnVVdTBPVzVZQ0xLQ3o2UdIBuwFBVV95cUxON2NFVDVvRTVRMGxVOFdQbmZKTTdhN2xXMDRXTEhUNUh6YklibTJQc3h1MkJQSm1oNEJNV2tfMWdLd0MyQVJpZ0NERXRmS2V5bVlPVjhVN1hJNTY1V2RUMS1BQUUtdF91TXdHWVAtUnh3S2NBYVkzTklHMkZNWTlQeVB1MWdqOFd4SFBvZ0ZsQTcyNThhb1ItSkE3RHJOemRaU2ZhY2JtM2RZbWFmZThUTmZkdDFGSjk4Sm5n?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-09-18T18:17:00+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNVUNHZlhJZE41SjFxelh0R3V4UzNDUWhUZmQtanZLcEtPc2JXLVRvbnRNM0JCNUgzb3dEcHNaMy0xOHBTeGs1cmdGNEUwXzBrcTFEX080TkowTG5pbm5IUU9ieF94OHV4RDNqRmhxLUpyU2RyeU5lR0U0YmR3N1VobTRlVlI3cFNHOW1YZ3JaWXp1TUJSeGw5QUdfSVZpckRxaG9oX0ttZnVVdTBPVzVZQ0xLQ3o2UdIBuwFBVV95cUxON2NFVDVvRTVRMGxVOFdQbmZKTTdhN2xXMDRXTEhUNUh6YklibTJQc3h1MkJQSm1oNEJNV2tfMWdLd0MyQVJpZ0NERXRmS2V5bVlPVjhVN1hJNTY1V2RUMS1BQUUtdF91TXdHWVAtUnh3S2NBYVkzTklHMkZNWTlQeVB1MWdqOFd4SFBvZ0ZsQTcyNThhb1ItSkE3RHJOemRaU2ZhY2JtM2RZbWFmZThUTmZkdDFGSjk4Sm5n?oc=5\" target=\"_blank\">BTG fecha acordo e assume gestão do Nubank Parque, estádio do Palmeiras</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Estadão</font></li><li><a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNU1pkaUdWN2dHcm9zV210Nk9ubzJFZndDaEozdmdvUmU4cWktWEhxbjBxSEVpTG9zZDU2SDEwYnRud1hQaTZFM2VTUE11MFVlUVQtdS01YXpsSnRLem9HWk1Nd3NGTk5Rb3R0U0swYVJQR3pqU2IwTUo4MjdxYTVJVlRycWNSX09mVEJpUDZPS2Rxalp4aS13YnBYMkwzRDd3M0NiS1RUNlRxZmJlMkhnS2tGRU1TMkFZZ3NhUWNjTzNyU1hk0gHYAUFVX3lxTE5EU1FaYmVBYURnZW1UVWlpeGZIY3pBUmQ0VE5oQ1ROdjkyWXJ0VFZhM2RTV2l5dy1TaXNnSkU4ckI1eEZEWXRLVXhDTVZndHVlN0VUUmkxeFQxYWJnVkYteEx6S0tnNHNrNi1mQ0paYnhSVXhOeHphX2w0X1ROb3EtX25UdnBEbEJYOEx5cXUtX296YmN5X2tqekZPSTdKTEpYLVVya1BiQVV1ZjZsU2Z2dkZ6UnlNdmR1VE5SazNlMnNkVjA0UVMwQ1EzbmFaMG1ud1pEemlpYw?oc=5\" target=\"_blank\">BTG Pactual se torna acionista majoritário do Nubank Parque após acordo com WTorre</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg Línea Brasil</font></li><li><a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ2MzRF9oRS16TE9IRjh3OFY4UndDTTRyUGJzUE5GOGNxdV94TUhiOVMzQVlaT3Q4X1hXSThjT2I1Y1NzZzdQNnZoOWpSRjNqUkluSEtwYV9LSjY5TFdQeGNuRUJPR25xTEhjWFBtSFFUeVkwaGwzRWZYSkVOeEN2aTJHOGkydHRlSHFiajZoQnJFU2lPRlRzbjdSUUxGbmVoZEk0YkJuQnZ1YjB0N19aQUNwSFdlZw?oc=5\" target=\"_blank\">BTG assume controle do Nubank Parque como acionista majoritário</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Folha de S.Paulo</font></li></ol>",
-      "source_indices": [
-        48,
-        59,
-        60,
-        61,
-        69,
-        70,
-        72,
-        76,
-        98
-      ],
-      "primary_index": 48,
-      "axes": [
-        "Produtos Novos"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": false,
-      "trigger_reason": null,
-      "why_it_matters": "O BTG assume a gestão do estádio Nubank Parque, ampliando sua atuação em entretenimento e reforçando a marca. Para concorrentes, isso sinaliza diversificação de receitas e maior visibilidade de marca, mas não altera diretamente o negócio de investimentos de varejo.",
-      "relevance": "média",
-      "also_reported_by": [
-        {
-          "source": "InvestNews",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Kc2tObmhFeFVXXzdQaTJwcDMyWXJmbVpxWjM1NHdLN3hOY1NZdzhsNlJFZTJpMzVwR3pILU5zVUpqRnNONnplVlF5NTh2akxmWEdwdmVXTUk3WUtsaHRsME5pZ3BVSm1ld0tpdWpSQmMwcUl6SUZLLXFB0gF_QVVfeXFMTjBnWjZBYWdlSjdzcVN2V0dObnRmbC1KS1lMaWV1WVVMZUFoRDcwSDBPNVRiMVVJMUFydkpfOGlUWDJNbXhBUjU1OUhzNlhjSWxJcGdLLXhGd0tJMy1STGpPbXpCWVFHOThVdVl5YWZ2SlVpa2Y0QmNLbW8tMk1ZMA?oc=5"
-        },
-        {
-          "source": "Máquina do Esporte",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM2tIT2NQWHhWNm1tSXlmNVhqdkROQ0JpOEZFMEs2NkZCQ1dUSEdoamNQZVdDbklRbjRrRnJGa0dZZWhDbEVMM2VGMzRrS2x2UlhXQjBJaGk3bkc0NjZ0bWIxVU1aNVhFNjJHTndwT3ozUjJ6YThQLVJtTXYwQ29nNGhkQjZIYV9QSTV3eTBQUGJKLTNxTndkbDBXXzFiYkFveUJUX1k2SHlrSHpfRHNaMmxaMkxVSncyR0ZNOHB2TmJ6OHNLREE?oc=5"
-        },
-        {
-          "source": "thefootball.com.br",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3BXUTdyaWUzcU8wWGczLVJZTVFoSXdnak9HZHdoV2NXbVZMN3BhWFczMkNhNlB4SzJlNnlQYmx2SVRjN0l6cUlJZVlOS1RCQkJWV2MxVzRld0hDeFktVk5aNFh2YWhFRFZGSGRQOU9KQ015VERXMTVpQUFMeDUwZ3gtSHhIVUlackFEUzRFZmdhQV9zM01ieVp3dkFvdkJWRExWWlVlMGk3dm4xazdSR29fM3ZNRU5Fdk5ZTm80bw?oc=5"
-        },
-        {
-          "source": "BPMoney",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONENHR1QxaFl5NDlSd1VXR3U4cUhHUzIwZm84UW9iZXdHOEl3c0dweERCUEM5TFFLeW5uWng0dUVoZjFxVjYyVnhRNzhOOUc4XzBQQ1hLOHQ1bkdoVWRoSFVPSjdzaWxxRHpDcXlYZ0hxOElsZW1Ud3oxLVEtemNEYkpSUXZ0d3FYUjZCWVVHeURDWnJRWlR1Qm5mempnMTZ3MnVxLUMwV2JkWFRscF9neWc0alQ?oc=5"
-        },
-        {
-          "source": "Correio Braziliense",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWFpEWWM3R2R2czB6bi1sNTZyVFVKa21rcjVnUkU3QTVEZWJlU0hVOWhaV2VvRHh3OW1hQWtOaDh3SkVmU3JyU1ZqbjVwTVZsQWVXanRVeXdDSm5ESFJBaFVPbVBaSFdPZ2RpQ2pzeU5tS1VHcE1PNzA3MWxjZDRJQndsTHBTWmlGYVRieFJEME00Mm1fenNKZHppenNjOEdGYmZPWEN0NElMRzZZd19SWHgxSE1TMEJ3dmhfd0dHLUlQVWZPWTVveWVZYjDSAdIBQVVfeXFMUDV3RUJaYUh1OFctNkxIOW1qSkZZbFlIdVhZUExjRk5XTkRyVE1iTGxEWXdxTnp3TGZIdW5Qdmp3TDZDdFJCUFhXSlNaY1YtLTBsR1oyNVhTVnBWcDdlYm1Zd3pwRE1kM2xQYVNjVnRtbnlHMDE3SlZaMXhiWXRiS05fUnBTUTF0WW12SE4yeGl3STYxb1JUSnYxSkpDSXdmdDQ3N1R0dmROOE9QdjBfeldxUlJQSEJQTjJPOWlIaWZ5bmt3UDFScktPMEFTMGFPaUZR?oc=5"
-        },
-        {
-          "source": "Notícias ao Minuto Brasil",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTnpKZmI3RkJGc01uYzZ3YXc4UElVUFhJazI1Sm9XVG5pMDhOYmRQejdSSWdjZXFRVnlFNElWYTlVMjREc3dfbGFhWE44QkpacW5CY3dxTW1TMVF5dTBnVkxldzlMQVZFbUx1N2hqdTJ4UDlPei16blgyTXNIaUQ3ZmFYRmt6ZFowMzJ5akhNRzAwZUxyVU0xNmpvbkxmQWpoSldfb2dsQlVjUExFaU5lSXlZenAtdw?oc=5"
-        },
-        {
-          "source": "Diário do Centro do Mundo",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXZZZE1kVklBLWxOSVFfVW9fRVVxaTE3blF5WkN5MUVsNWYwbFR0LU1sSTdOZkY1S1AzRUYwcE53ZGhfVUhweGhZYUJudVc5UzEwTnRqZExIYWh1cFdmanJoWUtHU0daRUVtTDZKRmFCVnF4ZkwtaDQ1RkN0bmRkaWVmM0xxMEdRU0QzLVVCZ0dxOXJPMmpkRXBoWlJ6ZVlqZVhTdE53?oc=5"
-        },
-        {
-          "source": "MKT Esportivo",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRl9TTU1RcnpSTHBpMkt1cHFqRlh6N3FGMnVmcE4tNHE3WjFXQ2JsQlVZVXJKYnZZQnBPOEh0WFIwWUpEeGUwSlc1b0E4Y2FwdGJ6OF9lYkJCYTl6YWRENWtVX2x2cFI4MGxuR09NMEtSN010RDVOcFJla3BNcXJzbHNFWmo2R3FRb3lRc2xYYVFsQzBMV0FTNzYtdERJUQ?oc=5"
-        }
-      ]
-    },
     {
       "competitor_group": "XP/Clear/Rico",
       "matched_alias": "XP Investimentos",
@@ -4680,6 +4588,108 @@
         {
           "source": "Exame",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUW9NbWNDdHR0RXhWQzhHZERSeUV5Z2VTTW8yX21ueWVJTzlxYVhrWWJHY0tQOVhpT2o3bWJoSTZjMVo2al9UNWI0N2x4WHg4cjZSOXgtbjMtb2t0ZlV2c0RxUjFNUkVPZkRxcFZNTHpGcF9SV3BIcjJobzFrWDIwMHNtWmZraHNGM0diekRnQUVjVUZxWk51YU10T3VaTk1uQjVjWHpGbmpTYXVUTmlOeF9DX19ILVBUOVVaUkMzdFQ?oc=5"
+        }
+      ]
+    },
+    {
+      "competitor_group": "BTG Pactual",
+      "matched_alias": "BTG Pactual",
+      "title": "Fundo da BTG vence leilão e investirá R$ 14 bi em rodovia na Bahia - Poder360",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdnByeERNOG52YllWWE9EN2oxakI1MkRvWTdxZFlmTUI0cjFMc0pseUlPR3JxNTQ2U0ExbmQzcjIyc1BhYW9zWjZPb1VLdkJDb2xmdS1hTHBGQjNVbjVnazFzWWhyWDVHbXU2X2hHMkFXX2NEX2t2QjYtaGh5Wnp1dWR6N3pnQUJkN2p4Ym5qUEdobUJpX1piRVh3UUxvX0NBQ2VHUF9YNjNTZw?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-18T13:55:52+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdnByeERNOG52YllWWE9EN2oxakI1MkRvWTdxZFlmTUI0cjFMc0pseUlPR3JxNTQ2U0ExbmQzcjIyc1BhYW9zWjZPb1VLdkJDb2xmdS1hTHBGQjNVbjVnazFzWWhyWDVHbXU2X2hHMkFXX2NEX2t2QjYtaGh5Wnp1dWR6N3pnQUJkN2p4Ym5qUEdobUJpX1piRVh3UUxvX0NBQ2VHUF9YNjNTZw?oc=5\" target=\"_blank\">Fundo da BTG vence leilão e investirá R$ 14 bi em rodovia na Bahia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Poder360</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeXdtSlNiTFVmd3VBMjJEY1BlbmNoS0pjVmlONWNleEZUVUVWWTFnemRDV1BYMzJMRWZzTU5sel9SOWVEQVVaVWZHenZNakdKcHpuSHlGVjlUczUyWHVZRjdnQ3FMNWk1MVNMWUVmdnJTWk44OVdPcmluMldHbzVSYTNnNW1kSTZBWEt4MnpjZGJxNTVsdWtfQkZaNnZFOW5TaXVDemEyQ08yZw?oc=5\" target=\"_blank\">BTG PACTUAL VENCE LEILÃO DAS RODOVIAS BR-116 E BR-324</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bahia Econômica</font></li><li><a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPeE15d0EyUWhPVkNxd1dlZkZ3cEMzNnBQR0ZJWUFhOVFDMEVlaE1YRTBuVnF6U0dlVHduLUhFZXRBeUp1MkR5UGEtd1JOOTFwS1RHU2d1RTJLYlhWTFdWNUhHLUdaSWxBamNrTk8yT0FfczJrMTBSVlNCWk16bUZjTjVHd3FkSnFIMm1WYlhjbi1MRWtHZjZEWkRROTF2aE1VUExBM1BEZXlHZ25PSkE?oc=5\" target=\"_blank\">Fundo do BTG vence leilão da Rota 2 de Julho, corredor rodoviário na Bahia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN Brasil</font></li></ol>",
+      "source_indices": [
+        35,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        52,
+        53,
+        54
+      ],
+      "primary_index": 35,
+      "axes": [
+        "Risco/Regulação"
+      ],
+      "confirmation": "confirmado",
+      "daily_trigger": false,
+      "trigger_reason": null,
+      "why_it_matters": "Fundo do BTG vence leilão rodoviário de R$ 14 bi, ampliando o braço de infraestrutura do banco; é negócio de atacado, sem tocar o investidor varejista.",
+      "relevance": "média",
+      "also_reported_by": [
+        {
+          "source": "Movimento Econômico",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3g5cUhEM2ZUTklRSmkyaTVNNl92SEpnM2x2MmxmQ1JCeUZDeHZqZGlIc0M2b01ZVTdfai1TUkdGMVBBc3p6RmlmNW9Gd3pSaXpnbXNQQUlsMXhLeFI2dkVzZjRhcUtlQ21qQk56ZzluSFVjeE9Wel9uUGFrUTNqY3pXdHVJVFBYZjk5UTFfcWV1bk9uVkZ6b1dabG5kOHhtMndUbzRYdEx3cWVqanZ4TkxaYUlzLVJYS0tJWDI1bTg0TG5XcHNZX2o1emNuQ0lGc25pd3N5cw?oc=5"
+        },
+        {
+          "source": "Estradas",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUDE2a3BEaVBSRjVOYkptWllaM0MwUDU3dGg0NnFiVGk0MWdEeXUybGJHblFjeVc5QzNyTzZOb0xEekl1RjQxTXRYek05SWltRDdyOEJWcGIwU3NtNDJzd3pOUUJ3bTB6aWxhMmQ3MndBTmYzTGZQa1FKRlRDdnluTW9IdEpHZ01Rc25pODJPSG9MMmd5emVEVEVCQWhwNnRrLWlQbVluNGlLRkFtekdLSE9qMHhvMU4wNHN4ckVmMjhGcnFGUms2RXpR?oc=5"
+        },
+        {
+          "source": "Jornal Correio",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSGJZYkxRNjJ1NlNsalkwdkJOc2xMdWE0bkN6dEZqSGxGdWtHcFZQcG9DdV91NGJhTkdaRWlzRWxYd3FfSkJYTnpKQ2lyNzRRVUZWMVMwRHZSdVpyY3J6aU42UVJpMTNkcXA4OGR3NE80N1I3bV9NY3VVX2FYQUoxUlFlYjlMTGQ5M3FPM2JtVjl4ajVoOTRnVmVKb3FyYmpxbDVhYjEtRVRlVEFqZzhtdDljWVdtdnNLNmc?oc=5"
+        },
+        {
+          "source": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lSDVMV1dwZGwxZXRaNzR2RHoyVWVKSmZZMnQtOHM4UTl1c1JDdndDRmF0QnJXaG5PQTR2VFViaDVKYmtYRVhhTkhtWktiTzYyUHNOSlBn?oc=5"
+        },
+        {
+          "source": "BPMoney",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWlBEOFhLZklKTVktSmhONzRkTzdqMnZSbGx0NUZCWnkyZWN5aUxMeXhYbENSakVuWWN2NW5YMWt5WHJ2dzBIZG8zdmg3dlp3QUpGczlCTDdJc1FDOVc0VzhHMzNmRzNFZFY3ajFnSFhYQmdFandXMkVCaVBnYW1ySXZyZFBOZVlDR2tMYmZBam5KZGlR?oc=5"
+        },
+        {
+          "source": "Alô Alô Bahia",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM2hEYXVZQXJSMzFFOHpCNnJ4UUJXc2hEV0VrY1EweGYyLUJhWkVmcWt0d1BPV3B5YW9Fc19fdUhhVHYwWGpacGgwcmV3UElzTTZIZC1uWjBCNUxJdFU4b0RnSzFOc1FScVJVZjZJR2JLNEVzbWJFYUJjdG96dmhTMDQ1anIxemt0WHl4UkN2SUVtOUF3WmVfWFI3SmtBN19aWjRVY0FYaGlLaVdnaEJ0QnQtU214R2pGMkhTeVBQTzV2V2lfT1lZTlJXRWRRaXhTNUk4QkRGLVE2UWM?oc=5"
+        },
+        {
+          "source": "Bahia Econômica",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQkdHZFRtamswXzl3OFB0b1ZxaVFQX3g0MzFkREU3Z1FIalhJek40Y2syTUFDQUhmd3VDZUpHU3RYNnJOT3dSZXhRZTVzZ2haTmtpRFB4RWFPWVBJQzZmV2pET2dlUEhmcDNFXzdmUm1WcWhGcXNLM0tPR3dkeXd4VWJsVU5wM0JHdm9SZ21tT3NyVFljeS05b201aWlodU1VNjJN?oc=5"
+        },
+        {
+          "source": "Farol da Bahia",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY0xfdUVMSEJYelc2UDNCSTZJdUxVZkhvc0JjM0twejlBUzV3aVZRMnhZWFYxUWlPbWgwM1Q4Z3JieGZDaEZNYldBWC1lUDg4MDZmNzZNOHNSOG1mY09NWnlMVnpRN2FWbmRZM01xdDdISnkzb3Z3aVFYTUxkTlF1cHZpeXdJMHF3SE1hcFJhVWRSY0ZwU3VCUmZqUnlibFNSTmZzUlc0WE5KdEJwY3c?oc=5"
+        },
+        {
+          "source": "Blog do Velame",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSXpUNlVUaXdxOTZKX0pXVC1KTFJydTIzWkl5OEY2VjJmYW1TZXN2aDd3eGVPYkp1a0tIQXp6MFRzNDBiTUc0emdza2ttM0g0MllsakJsWm83SjZRYXhsVDZiR0ZiZkhzVnROa0h5Y1FnS1hqcHVIXy1sdGJ3YWhQWXBnTkRBd0lROUt1czdFSFMxcWZsaVdVaWZUeGk4ejd0MkxiZXU3OHFCT01DY3R1N3BTZnFGbXJxZTRPTmFPOExGVFBRUGZkZGdB?oc=5"
+        },
+        {
+          "source": "bahia.ba",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQXFLaS1LcklPSkl3OGd5RmJsbldVVWJzQmlZMEpRTzJWQW1VQ3ItZGxQNGs5WHFKOTdSNkd3ZldOSnNpRnpzRTB6Znp3djcwVUZqRzkyTVVIemtfY0Nld2dnRGpZWDhuUThFU2NZVUkzV0FwQ3hPV05GUjVuTVBra3QwUE5uUVNBUG5vUjl5cWdrdWM?oc=5"
+        }
+      ]
+    },
+    {
+      "competitor_group": "Bradesco/Ágora",
+      "matched_alias": "Ágora investimentos",
+      "title": "Ágora Investimentos anuncia parceria com Netão, do Põe no Bolso, para ampliar atuação com traders - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMmRDdk9BY3I0UVp3c0JpNHkydE1IbkxNbmd4VFZtWkNMUXdNT1RXellzV0JzdHZ0ZDVFTEdZNkZFa2hMQ1NVNHhMbUlPRlhaZUtPdEZqV2RQZEJVelFUWWI3aWZSeGNYZG1VaUpNRTlWMWZ2XzB1RmdzMG15VlI4WTYyWktFNHQzVmVENGUzdDh0SFN4NlFOQW9vcEdvT090aXR3ZVpNVjVZVUtiTVJ0OFhZQ0dXbzlVaXl6MjUtd051M0NSRmJFZFZ2Y01kazA4ZUVPNmpxTF9TRUVRb0Y4QmdWWklibDU1NWfSAe8BQVVfeXFMTnJfd1BGNXRFRnBNZndBQUxjSFVsVG1pSFVFdVRIMzVoRE9RZy1ZNzY3MHhxckhDQzBzSG9hVTk0TGo5V0g1cmtLSDBlTE5rYm9EdWxLZzVnWElnNVl4dUpvX3F6NnliS2JqVGhTTjNBa2R5RnA2c1d3WlhMRXVhNDFOVk9WeEhxZjFid1ZSNlhTSUV5Ynk4U2xFY2VKSE1raGhhcFRnNk9kOE1VSmxndndlU0ZpTHk3VEdOQWdLbk0xbDU3Ry04QUxMQkNFMEZPMnFJS2YzR2wzbDZ0dW1zVTJjcGRoRXRCeVRKaDdzNjg?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-18T11:55:20+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMmRDdk9BY3I0UVp3c0JpNHkydE1IbkxNbmd4VFZtWkNMUXdNT1RXellzV0JzdHZ0ZDVFTEdZNkZFa2hMQ1NVNHhMbUlPRlhaZUtPdEZqV2RQZEJVelFUWWI3aWZSeGNYZG1VaUpNRTlWMWZ2XzB1RmdzMG15VlI4WTYyWktFNHQzVmVENGUzdDh0SFN4NlFOQW9vcEdvT090aXR3ZVpNVjVZVUtiTVJ0OFhZQ0dXbzlVaXl6MjUtd051M0NSRmJFZFZ2Y01kazA4ZUVPNmpxTF9TRUVRb0Y4QmdWWklibDU1NWfSAe8BQVVfeXFMTnJfd1BGNXRFRnBNZndBQUxjSFVsVG1pSFVFdVRIMzVoRE9RZy1ZNzY3MHhxckhDQzBzSG9hVTk0TGo5V0g1cmtLSDBlTE5rYm9EdWxLZzVnWElnNVl4dUpvX3F6NnliS2JqVGhTTjNBa2R5RnA2c1d3WlhMRXVhNDFOVk9WeEhxZjFid1ZSNlhTSUV5Ynk4U2xFY2VKSE1raGhhcFRnNk9kOE1VSmxndndlU0ZpTHk3VEdOQWdLbk0xbDU3Ry04QUxMQkNFMEZPMnFJS2YzR2wzbDZ0dW1zVTJjcGRoRXRCeVRKaDdzNjg?oc=5\" target=\"_blank\">Ágora Investimentos anuncia parceria com Netão, do Põe no Bolso, para ampliar atuação com traders</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Estadão</font>",
+      "source_indices": [
+        67,
+        69
+      ],
+      "primary_index": 67,
+      "axes": [
+        "RV/Trading",
+        "Produtos Novos"
+      ],
+      "confirmation": "confirmado",
+      "daily_trigger": false,
+      "trigger_reason": null,
+      "why_it_matters": "Ágora fecha parceria com influenciador trader para ampliar atuação com day traders, sinal de disputa por aquisição de clientes de renda variável.",
+      "relevance": "média",
+      "also_reported_by": [
+        {
+          "source": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVWVTa1JoelNsUUlRUUNIQnY0LTE0Q1pKcGNDNWRlRE9GNDZ4YVhGdFNaWUxCeUFBbno0TkY3YTBidk5XdXZLTU14TEN4RWZFeTFOSFZIWFVqRk1uRU9wY0VadjJWWHpHeWl5RU5tZ3JXaTctSXJITHFScEFxSHIwOUl2WG1XVVlJTDMyM0lkVEVmTldjcWxfaGw4TW0wUGlBbFVJaS1sVlpVa0c1RDJaU0ExOHhzbTBybl9sbkszcnJaN3NZM3F6VzI3cEJ1VnJJOWlKWVBjMUtNRE5pbzlIMDAyQVRkNzBJM1cwUThQRlVIY1JX?oc=5"
         }
       ]
     }
