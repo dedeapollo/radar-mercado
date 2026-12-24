@@ -1,28 +1,6 @@
 {
-  "generated_at": "2026-12-23T16:55:03.424053+00:00",
+  "generated_at": "2026-12-24T16:53:33.849408+00:00",
   "items": [
-    {
-      "competitor_group": "BTG Pactual",
-      "matched_alias": "BTG Pactual",
-      "title": "BTG lança carteira de reserva que combina bitcoin e ouro tokenizado - Valor Econômico",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPandpX3NNVzlHeE1OSWVudjBaUEtHNEdDNjQxWV9jaWZ4VjI3a3pEemlwMVdEQWpLYkRqelkxdTFfazRJbTZuZHBXRnROb2swdkRnamxjVlhwcnJvU19PbGZvckg0V0QxSDdFLU5kcXVlUXNRdXJSSVphdlU4VzU0TUpnb0lDSWktaXRaT09JMElwV2Q1QmVza2lRblZFSXI1U2ktaFpoWHB0MV9xbXUzamtPd1lzTy1aT3pfOXZxaENMd9IB0AFBVV95cUxQTFV0UVVYS2JCcFI5OTV1UlVaYnc5S2tFMC1IQkFzcnF4dkVDUkludC1xWnBrYkxlRE9GdHBMQlVMM3hubFdIWTZWOGVKNHFYSERPWWkzbmhjekNIQjJaeFdjU2RTaGg5UzU4ZkkzRUluM3pyZlQzTE10UWhmaFRPU3J5dXVJWHIwSFBBWjZHelpNR1BmeGtsM1p6TGxjOTdrYUlwSjVmV1Q4aUpwTEJZbE1sQ0FhZ21CSEdhb0JaeHdkamRfaEhHNlM2UjIxRkN3?oc=5",
-      "source": "Valor Econômico",
-      "published_at": "2026-09-25T01:05:42+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPandpX3NNVzlHeE1OSWVudjBaUEtHNEdDNjQxWV9jaWZ4VjI3a3pEemlwMVdEQWpLYkRqelkxdTFfazRJbTZuZHBXRnROb2swdkRnamxjVlhwcnJvU19PbGZvckg0V0QxSDdFLU5kcXVlUXNRdXJSSVphdlU4VzU0TUpnb0lDSWktaXRaT09JMElwV2Q1QmVza2lRblZFSXI1U2ktaFpoWHB0MV9xbXUzamtPd1lzTy1aT3pfOXZxaENMd9IB0AFBVV95cUxQTFV0UVVYS2JCcFI5OTV1UlVaYnc5S2tFMC1IQkFzcnF4dkVDUkludC1xWnBrYkxlRE9GdHBMQlVMM3hubFdIWTZWOGVKNHFYSERPWWkzbmhjekNIQjJaeFdjU2RTaGg5UzU4ZkkzRUluM3pyZlQzTE10UWhmaFRPU3J5dXVJWHIwSFBBWjZHelpNR1BmeGtsM1p6TGxjOTdrYUlwSjVmV1Q4aUpwTEJZbE1sQ0FhZ21CSEdhb0JaeHdkamRfaEhHNlM2UjIxRkN3?oc=5\" target=\"_blank\">BTG lança carteira de reserva que combina bitcoin e ouro tokenizado</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Valor Econômico</font>",
-      "source_indices": [
-        40
-      ],
-      "primary_index": 40,
-      "axes": [
-        "Produtos Novos"
-      ],
-      "confirmation": "confirmado",
-      "daily_trigger": true,
-      "trigger_reason": "LANC",
-      "why_it_matters": "O BTG lança uma carteira de reserva combinando bitcoin e ouro tokenizado, ampliando a oferta de produtos cripto para o investidor de varejo e intensificando a concorrência em ativos digitais.",
-      "relevance": "alta",
-      "also_reported_by": []
-    },
     {
       "competitor_group": "Genial",
       "matched_alias": "Genial Investimentos",
@@ -4612,6 +4590,28 @@
       "daily_trigger": false,
       "trigger_reason": null,
       "why_it_matters": "A Ágora reformula a experiência do app para investidores, movimento de CX e produto digital que compete diretamente com a experiência de plataforma das demais corretoras de varejo.",
+      "relevance": "média",
+      "also_reported_by": []
+    },
+    {
+      "competitor_group": "XP/Clear/Rico",
+      "matched_alias": "XP Investimentos",
+      "title": "Grupo Ibirá compra assessoria da XP com R$ 400 milhões sob custódia - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcmZSMVFBQ3hiRHY5OVFEaG54RXczVWRHNHVIWXNIakhENGppblRid3VDRjNIb1RSNUJnVjJnNXFTYmZyNHJKWmR6N2pRT1llVDFsNFdLM19CSXpqbERWUjdiQ1BrcndSdU1rc0RRckZ6TXl1RFlpWGVhNm5YRU9OTWQ3c2ZpRTFXaXk5TVE2d3lnTTBFNEJMbTI0TzE3dENHc3ZqU2ZtSdIBrAFBVV95cUxQR2hoWlFKRUJmaDE4a3hPcERFY1l4LVg4YkdxX2dwMm9uQXpTaXFFcWNpNEc1bzRWMWhpeUtac0NDMFJOMDAzRUtiYnljWkJLQmU1U1M0TkRrMWs5RDRtVWdISHI5VG5ZSWhPaUxKYk15REZfdjRSWjA0dndTRzY4dmhOQUZtYXlSNkZlMlRQMUVZeXZEcnI0dFZJd1FOeERTZVljZkwzcWp0QTRP?oc=5",
+      "source": "InfoMoney",
+      "published_at": "2026-12-22T14:39:02+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOcmZSMVFBQ3hiRHY5OVFEaG54RXczVWRHNHVIWXNIakhENGppblRid3VDRjNIb1RSNUJnVjJnNXFTYmZyNHJKWmR6N2pRT1llVDFsNFdLM19CSXpqbERWUjdiQ1BrcndSdU1rc0RRckZ6TXl1RFlpWGVhNm5YRU9OTWQ3c2ZpRTFXaXk5TVE2d3lnTTBFNEJMbTI0TzE3dENHc3ZqU2ZtSdIBrAFBVV95cUxQR2hoWlFKRUJmaDE4a3hPcERFY1l4LVg4YkdxX2dwMm9uQXpTaXFFcWNpNEc1bzRWMWhpeUtac0NDMFJOMDAzRUtiYnljWkJLQmU1U1M0TkRrMWs5RDRtVWdISHI5VG5ZSWhPaUxKYk15REZfdjRSWjA0dndTRzY4dmhOQUZtYXlSNkZlMlRQMUVZeXZEcnI0dFZJd1FOeERTZVljZkwzcWp0QTRP?oc=5\" target=\"_blank\">Grupo Ibirá compra assessoria da XP com R$ 400 milhões sob custódia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoMoney</font>",
+      "source_indices": [
+        9
+      ],
+      "primary_index": 9,
+      "axes": [
+        "Produtos Novos"
+      ],
+      "confirmation": "confirmado",
+      "daily_trigger": false,
+      "trigger_reason": null,
+      "why_it_matters": "Consolidação de assessorias credenciadas à XP mostra movimento de M&A no canal de distribuição, pressionando concorrentes a reter redes de assessores.",
       "relevance": "média",
       "also_reported_by": []
     }
