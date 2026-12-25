@@ -9270,5 +9270,28 @@
     "why_it_matters": "Consolidação de assessorias credenciadas à XP mostra movimento de M&A no canal de distribuição, pressionando concorrentes a reter redes de assessores.",
     "relevance": "média",
     "also_reported_by": []
+  },
+  {
+    "competitor_group": "Itaú/Íon",
+    "matched_alias": "Itaú investimentos",
+    "title": "Itaú deixa IPO da Avenue de lado e planeja assumir 100% da empresa em 5 anos, diz CEO da Avenue - Estadão",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44X3ZSRmFfaXZpekx6SThVSlZvaWhrajA5M3R3TWphUWs4OUd3TXVZaER2UGozTTROcGtXeEEyd0liYW5OQ1ZqZVRpZEVHRWprOUVNSWpidW9sSmI0LXQ4S2VTaU5jbGd1MUZYMEtPTE9qaEJOdDk1dThDa9IBgAFBVV95cUxQZWdRcE04a2hrQ3FLclhYekI5TFI3bWpwVDJ0c0VTWm9QaUtVWHF5WXM0SHdEZGJFVG1kUVpnVmJVOTlGNXdBMkF4cHpaYkR4amxqblZCSmhFY1B1RjVKVHB0QjJfSENZaVROM2U0UUVfM0dEX09XZzUtdlF3WGg4aQ?oc=5",
+    "source": "Estadão",
+    "published_at": "2026-12-24T17:00:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE44X3ZSRmFfaXZpekx6SThVSlZvaWhrajA5M3R3TWphUWs4OUd3TXVZaER2UGozTTROcGtXeEEyd0liYW5OQ1ZqZVRpZEVHRWprOUVNSWpidW9sSmI0LXQ4S2VTaU5jbGd1MUZYMEtPTE9qaEJOdDk1dThDa9IBgAFBVV95cUxQZWdRcE04a2hrQ3FLclhYekI5TFI3bWpwVDJ0c0VTWm9QaUtVWHF5WXM0SHdEZGJFVG1kUVpnVmJVOTlGNXdBMkF4cHpaYkR4amxqblZCSmhFY1B1RjVKVHB0QjJfSENZaVROM2U0UUVfM0dEX09XZzUtdlF3WGg4aQ?oc=5\" target=\"_blank\">Itaú deixa IPO da Avenue de lado e planeja assumir 100% da empresa em 5 anos, diz CEO da Avenue</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Estadão</font>",
+    "source_indices": [
+      44
+    ],
+    "primary_index": 44,
+    "axes": [
+      "Produtos Novos",
+      "Risco/Regulação"
+    ],
+    "confirmation": "especulativo",
+    "daily_trigger": false,
+    "trigger_reason": null,
+    "why_it_matters": "A consolidação da Avenue pelo Itaú sinaliza que o banco quer controlar a plataforma de investimentos no exterior voltada ao varejo, ampliando a concorrência em offshore para pessoa física.",
+    "relevance": "média",
+    "also_reported_by": []
   }
 ]
