@@ -9349,5 +9349,27 @@
     "why_it_matters": "O BTG abandona a administração de dois FIIs, abrindo espaço para concorrentes disputarem a gestão desses fundos e sinalizando possível reavaliação do portfólio de produtos de renda variável listada.",
     "relevance": "média",
     "also_reported_by": []
+  },
+  {
+    "competitor_group": "Nubank/NuInvest",
+    "matched_alias": "Nubank",
+    "title": "Nubank abre atalho para o cartão Ultravioleta pelos investimentos e zera a mensalidade de R$ 89 - gamepad.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1CMjBjMGd6aUE1MDBJbzJwc0RNZktFSDdJNFBlVThhUW8wSWE1ZXhCSVhRSEpnTHVPbUk4WGxZb24yX2VrclE?oc=5",
+    "source": "gamepad.com.br",
+    "published_at": "2026-12-31T16:10:07+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE1CMjBjMGd6aUE1MDBJbzJwc0RNZktFSDdJNFBlVThhUW8wSWE1ZXhCSVhRSEpnTHVPbUk4WGxZb24yX2VrclE?oc=5\" target=\"_blank\">Nubank abre atalho para o cartão Ultravioleta pelos investimentos e zera a mensalidade de R$ 89</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">gamepad.com.br</font>",
+    "source_indices": [
+      20
+    ],
+    "primary_index": 20,
+    "axes": [
+      "Produtos Novos"
+    ],
+    "confirmation": "confirmado",
+    "daily_trigger": false,
+    "trigger_reason": null,
+    "why_it_matters": "O Nubank usa o relacionamento de investimentos como gatilho para isentar a anuidade do Ultravioleta, reforçando a estratégia de cross-sell entre carteira e cartão premium e pressionando a retenção de clientes de alta renda nas corretoras concorrentes.",
+    "relevance": "média",
+    "also_reported_by": []
   }
 ]
